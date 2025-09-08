@@ -1,206 +1,236 @@
-# فعال‌سازی سریع ویندوز ۱۰ و ۱۱: راه‌حلی ۴۰ ثانیه‌ای
+# فعال‌سازی سریع ویندوز و آفیس: راه‌حلی ۴۰ ثانیه‌ای
 
 [![Readme](https://img.shields.io/badge/README_IN-فارسی-blue?logo=readme)](README-FA.md)  
 [![Readme](https://img.shields.io/badge/README_IN-ENGLISH-blue?logo=readme)](README.md)  
 
-> این مخزن شامل روشی است که می‌تواند ویندوز ۱۰ و ۱۱ را در کمتر از ۴۰ ثانیه فعال کند. هر دو روش با نسخه‌هایHome، Home N، Home Single Language، Home Country Specific، Professional، Education و Enterprise ویندوز سازگار هستند.  
-> 
+# راهنمای جامع فعال‌سازی ویندوز و آفیس با روش‌های رسمی
 
-## روش اول (پیشنهادی)  
-**فعال‌سازی سریع ویندوز با استفاده از PowerShell** 
+> در این راهنما، با روش‌های متن‌باز و قابل اطمینانی مانند HWID، KMS، TSforge و سایر ابزارهای رسمی آشنا می‌شوید که امکان فعال‌سازی سریع، ایمن و بدون دردسر را برای ویندوز و آفیس فراهم می‌کنند.
 
-> [!TIP]
-> روش‌های زیادی برای اجرای PowerShell در ویندوز ۱۰ و ۱۱ وجود دارد. [^1].  
+نسخه به‌روز و جامع مطلب از طریق [[این لینک]] قابل دسترسی است
 
-یکی از سریع‌ترین روش‌ها برای باز کردن PowerShell در ویندوز، از طریق آیکون جستجو و منوی استارت است. مراحل زیر را دنبال کنید:
+# روش 1. فعال‌سازی دائمی با HWID
 
-<br>
+برای اکثر کاربران، روش `HWID` ساده‌ترین راه برای دریافت لایسنس دیجیتال برای ویندوز ۱۰ و ۱۱ است.
 
-### مرحله ۱  
-کافی است بر روی آیکون استارت یا کادر جستجو کلیک کنید و "PowerShell" را داخل کادر تایپ کنید.  
-> راه آسان دیگر: [^2].   
+<br/>
 
-<p align="right">
-  <br><img src="https://github.com/user-attachments/assets/5a10538a-c8c2-4934-868b-fd8e910f1f9e" width="540px">
-</p> 
+## مرحله ۱. باز کردن PowerShell به عنوان مدیر
 
----  
-<br>
+### استفاده از نوار جستجو (پیشنهادی)
 
-### مرحله ۲  
-سپس، باید روی `Run as Administrator` کلیک کنید تا پاورشل با **مجوزهای مدیر** اجرا شود.  
+1. روی دکمه "Start" یا آیکون "Search" در نوار وظیف کلیک کنید
+2. تایپ کنید: `powershell`
+3. در نهایت روی `Run as administrator` کلیک کنید
 
-<p align="right">
-  <br><img src="https://github.com/user-attachments/assets/1f25dd2a-16db-4053-a45c-aac6f8a9e470" width="540px">
-</p>  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9b27cd4b-21d8-4970-98bb-3c97010e09bf" alt="اجرای-پاورشل-با-حالت-ادمین" width="840px" />
+</p>
 
----  
-<br>
+> _[برای آموزش روش‌های بیشتر برای اجرای پاورشل کلیک کنید][1]_
 
-### مرحله ۳  
-اکنون، پس از یک مکث کوتاه برای لود شدن پاورشل، لطفاً لاین زیر را `کپی` کنید:
+<br/>
 
-```CSS
+## مرحله ۲. اجرای اسکریپت فعال‌سازی
+
+دستور زیر را کپی کرده و، در پنجره PowerShell جای‌گذاری (با راست-کلیک) و سپس کلید `Enter` را فشار دهید.
+
+**برای‌ ویندوز ۸ - ۱۰ - ۱۱:**
+
+```powershell
 irm https://get.activated.win | iex
 ```
 
----  
-<br>
+**برای ویندوز ۷ و قبل‌تر:**
 
-### مرحله ۴  
-حالا آن را (با راست کلیک) درون پاورشل جای‌گذاری کنید و به منظور تایید کلید اینتر را بزنید. در پنجره‌ی تازه باز شده، چندین گزینه موجود است که باید گزینه `1` را تایپ و اینتر زده و چند ثانیه صبر کنید تا پروسه فعالسازی کامل شود.  
-
-<p align="right">
-  <br><img src="https://github.com/user-attachments/assets/0c3689a1-1595-40b3-97e2-041dac423237" width="540px">
-</p>  
-
----  
-<br>
-
-#### تبریک میگم،  
-ویندوز شما فعال شد. اکنون می‌توانید با فشردن کلید اینتر پنجره CMD را ببندید و همچنین پاورشل را بسته و وضعیت فعال بودن ویندوز را از منوی تنظیمات بررسی کنید [^3].  
-
-<br><br><br><br><br><br><br><br>
-
-## روش دوم  
-### فعال‌سازی سریع ویندوز با استفاده از CMD (خط فرمان)  
-
-> [!NOTE]
-> اتصال صحیح سیستم به **اینترنت** را بررسی کنید.
-> 
-> فعال کردن VPN **ضروری نیست.**  
-
-<br>
-
-## مرحله ۱  
-کافی است بر روی آیکون استارت یا کادر جستجو کلیک کنید و "CMD" را داخل کادر تایپ کنید.  
-و پس از مشاهده گزینه `Command Prompet` آن را با حالت **Run as administrator** اجرا کنید.  
-> راه آسان دیگر: [^2].  
-
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/88ac970a-f24b-4acc-82c0-f8e7c0b05249" width="480px">
-</p>  
-
----  
-<br>
-
-### لیست کلیدهای لایسنس
-
-|            **کلید**            |   **نسخه**  |
-|:-----------------------------:|:--------------:|
-| TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 |      Home      |
-| 3KHY7-WNT83-DGQKR-F7HPR-844BM |     Home N     |
-| 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH |  Home sl [^4]  |
-| PVMJN-6DFY6–9CCP6–7BKTT-D3WVR |  Home cs [^5]  |
-| W269N-WFGWX-YVC9B-4J6C9-T83GX |  Professional  |
-| MH37W-N47XK-V7XM9-C7227-GCQG9 | Professional N |
-| NW6C2-QMPVW-D7KKK-3GKT6-VCFB2 |   Education    |
-| 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ |   Education N  |
-| NPPR9-FWDCX-D2C8J-H872K-2YT43 |   Enterprise   |
-| DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4 |  Enterprise N  |
-
-![rainbow](https://github.com/NiREvil/vless/assets/126243832/1aca7f5d-6495-44b7-aced-072bae52f256)  
-
-<br>
-
-### مرحله ۲  
-نصب کلید مشتری KMS  
-از دستور زیر استفاده کنید:  
-
-```CSS
-slmgr /ipk yourlicensekey
+```powershell
+iex ((New-Object Net.WebClient).DownloadString('https://get.activated.win'))
 ```
 
----  
-<br>
+**در صورت بالا نیامدن اسکریپت:**
 
-> [!NOTE] 
-> لطفاً یکی از **کلیدهای لایسنس** را که با **نسخه ویندوز شما مطابقت دارد** از لیست انتخاب کرده و آن را با عبارت `yourlicencekey` در دستور فوق جایگزین کنید.  
+```powershell
+iex (curl.exe -s --doh-url https://1.1.1.1/dns-query https://get.activated.win | Out-String)
+```
 
-> [!TIP] 
-> چگونه نسخه ویندوز خود را بررسی کنم [^3]  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6b72787e-f5ad-47a2-ab2b-ae93de9f70bc" alt="جای‌گذاری-دستور-در-PowerShell" width="840px" />
+</p>
 
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/1b6401e6-7e63-4351-8a92-fa355dfc30cf" width="480px">
-</p>  
+<br/>
 
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/90037069-7ea3-44a8-a9fa-e296f5e8d47b" width="340px">
-</p>  
+## مرحله ۳. انتخاب گزینه HWID
 
----  
-<br>
+در منوی ظاهر شده. عدد `1` را فشار دهید تاHWID" Activation" انتخاب شود، سپس چند لحظه منتظر بمانید تا فرآیند کامل شود.
 
-### مرحله ۳  
-تنظیم آدرس ماشین KMS  
-از این دستور استفاده کنید:  
-```CSS
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8b119e05-d506-4c42-91cb-ac58c9a2f189" alt="انتخاب-متود-hwid" width="880px" />
+</p>
+
+تبریک 🎉  
+ویندوز شما اکنون با لایسنس دیجیتال به صورت دائمی فعال شده است.
+
+برای بررسی وضعیت فعال‌سازی `ویندوز ۱۰` از این طریق اقدام کنید:  
+Settings > Update & Security > Activation [^1]
+
+برای بررسی وضعیت فعال‌سازی `ویندوز ۱۱`، از این طریق اقدام کنید:  
+Settings > System > Activation [^2]
+
+<br/>
+
+> [!NOTE]
+>
+> نکته مهم
+> 
+> دستور IRM در PowerShell یک اسکریپت را از یک URL مشخص دانلود می‌کند و دستور IEX آن را اجرا می‌کند.
+> 
+> همیشه قبل از اجرای دستور، URL را دوباره بررسی کنید و هنگام دانلود دستی فایل‌ها، از قابل اعتماد بودن منبع اطمینان حاصل کنید.
+> 
+> محتاط باشید، زیرا برخی با تغییر URL در دستور IRM، بدافزار را در قالب MAS منتشر می‌کنند.
+>
+> <br>
+
+<br><br/>
+
+# روش دوم. فعال‌سازی قانونی ویندوز با روش رسمی KMS، قابل تمدید هر ۱۸۰ روز
+
+> [!IMPORTANT]
+>
+> پیش‌نیازها
+>
+> اتصال پایدار به اینترنت
+> دسترسی ادمین برای CMD در کامپیوتر
+> اتصال به VPN درصورت اجرا نشدن فرامین — دامنه‌ها فعلاً فیلتر نشده‌اند پس طبیعتاً برای اجرای دستورها نیازی به اتصال به VPN نیست
+
+<br/>
+
+## مرحله ۱. اجرای Command Prompt با مجوز مدیر سیستم
+
+### استفاده از نوار جستجو (پیشنهادی)
+
+1. روی دکمه "Start" یا آیکون "Search" در taskbar کلیک کنید
+2. عبارت `cmd` یا `Command Prompt` را تایپ کنید
+3. روی گزینه **Run as administrator** کلیک نمایید
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4465a2d3-6c93-4ee1-bb63-94ab7b8e06ac" alt="run-cmd-as-admin" width="840px" />
+</p>
+
+<br/>
+
+> _[برای مشاهده روش‌های جایگزین، لطفاً اینجا کلیک کنید][2]_
+
+<br/> 
+
+## مرحله ۲. نصب کلید عمومی KMS
+
+در پنجره Command Prompt، دستور زیر را اجرا کنید. حتماً `Your-License-Key` را با کلید مناسب از جدول زیر که با نسخه ویندوز شما هم‌خوانی دارد جایگزین کنید:
+
+```powershel
+slmgr /ipk Your-License-Key
+```
+
+<br/>
+
+### تشخیص نسخه ویندوز شما
+
+#### استفاده از میانبر کیبورد (پیشنهادی)
+
+کلیدهای `Win (⊞) + Pause/Break` را همزمان فشار دهید. این کار بخش **About** را در **Settings** مستقیماً باز می‌کند و شما نسخه ویندوز خود را در زیر **Windows specifications** خواهید دید.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/647ef16b-9208-4ff3-a94b-825ffa99721f" alt="about-system" width="540px" />
+</p>
+
+<br/>
+
+_[برای مشاهده روش‌های مختلف کلیک کنید][3]_
+
+<br/>
+
+لطفاً یکی از **کلیدهای لایسنس** را از لیست زیر که **با نسخه ویندوز شما مطابقت دارد** انتخاب کنید و آن را با عبارت `Your-License-Key` در دستور جایگزین کنید (با راست-کلیک).
+
+<br/>
+
+### لیست کلیدهای لایسنس حجمی GVLK
+
+|       نسخه ویندوز       | کلید GVLK  |
+|:---------------------:|:--------------:|
+| TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 |      Home |
+| 3KHY7-WNT83-DGQKR-F7HPR-844BM |     Home N |
+| 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH |  Home sl [^3] |
+| PVMJN-6DFY6–9CCP6–7BKTT-D3WVR |  Home cs [^4] |
+| W269N-WFGWX-YVC9B-4J6C9-T83GX |  Professional |
+| MH37W-N47XK-V7XM9-C7227-GCQG9 | Professional N |
+| NW6C2-QMPVW-D7KKK-3GKT6-VCFB2 |   Education |
+| 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ |   Education N |
+| NPPR9-FWDCX-D2C8J-H872K-2YT43 |   Enterprise |
+| DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4 |  Enterprise N |
+
+
+<br/>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d5d93702-7865-4552-85d0-6916b1331bc0" alt="Install-KMS-Key" width="580px" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/50c23cad-7690-49fb-bf1c-d1c7cc66f0fe" alt="install-KMS-keyy" width="580px" />
+</p>
+
+<br/>
+
+## مرحله ۳. تنظیم آدرس سرور KMS
+
+سپس، سیستم خود را به یک سرور KMS عمومی متصل کنید. این دستور را اجرا کنید:
+
+```powershel
 slmgr /skms kms8.msguides.com
 ```
 
-برای اتصال به سرور KMS من   
-
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/9d634454-1c59-47da-874e-bfe575288fe6" width="480px">
-</p>  
-
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/2d2e6cfb-4e85-483f-ae0a-c7157d22da36" width="340px">
-</p>  
-
----  
-<br>
-
-### مرحله ۴  
-ویندوز خود را فعال کنید.  
-آخرین مرحله این است که ویندوز خود را با استفاده از دستور زیر فعال کنید:  
-
-```CSS
-slmgr /ato
-```  
-
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/5e495d42-6ce5-4884-9de2-96a56efb4343" width="480px">
-</p>  
-
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/aecd9cfd-8c09-4433-b410-a62205a8d692" width="240px">
-</p>  
-
----  
-<br>
-
-### مرحله ۵  
-اکنون وضعیت فعال‌ بودن ویندوز را دوباره بررسی کنید [^6]
-
-<p align="left">
-  <br><img src="https://github.com/user-attachments/assets/9ca70137-8e2e-4504-a52d-22f41d959bd7" width="480px">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/edd0835f-c314-4ef8-a87d-a33e29f3f7c0" alt="set-kms-server" width="580px" />
 </p>
 
-#### تمام ✅ 
-اگر اعلانی مشابه تصویر فوق مشاهده کردید ویندوز شما با موفقیت فعال شده است.
-در صورت دریافت هرگونه خطا ابتدا اتصال صحیح اینترنت را بررسی کرده سپس مراحل را تکرار کنید.
+<br/>
 
-<br>
+## مرحله ۵. بررسی وضعیت فعال‌سازی
+
+**همه چیز آماده است!**
+
+### برای ویندوز ۱۰
+
+**Settings → Update & Security → Activation** [^1]
+
+### برای ویندوز ۱۱
+
+**Settings → System → Activation** [^2]
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/da52f1bb-79c9-45db-bade-a0f56cd0a739" alt="activated" width="880px" />
+</p>
+
+<br/>
+### رفع مشکلات
+
+- **خطای 0xC004F074:** معمولاً به این معنی است که اتصال اینترنت شما ناپایدار است یا سرور شلوغ است. مطمئن شوید که آنلاین هستید و دوباره دستور `slmgr /ato` را امتحان کنید.
+
+- **این روش کار نمی‌کند؟** اگر همچنان مشکل دارید، روش **HWID** را از [**راهنمای اصلی**](./README-FA.md/#روش-1--فعال‌سازی-دائمی-با-HWID--امتحان-کنید)
 
 **کنجکاو باشید 🤍**  
- 
-[![Telegram](https://img.shields.io/badge/TELEGRAM-blue.svg?logo=telegram)](https://t.me/F_NiREvil)    [![Twitter](https://img.shields.io/badge/TWITTER-blue.svg?logo=x)](https://twitter.com/NiREvil_)  
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/25423296/163456776-7f95b81a-f1ed-45f7-b7ab-8fa810d529fa.png">  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">  <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png"></picture>
    
-<br>
+<br/>
 
-[^1]: [10 روش برای اجرای پاورشل در ویندوز](https://www.google.com/amp/s/www.minitool.com/news/open-windows-11-powershell.html%3famp)  
+[^1]: برای بررسی وضعیت فعال‌سازی ویندوز ۱۰، به مسیر زیر بروید: <br/> Settings → Update & Security → Activation <br/> وضعیت فعال‌سازی ویندوز در آنجا قابل مشاهده خواهد بود. اگر ویندوز فعال باشد، باید "Activated" را با تیک سبز ببینید.
 
-[^2]: راه آسان دیگر برای اجرای پاورشل: **کلیک راست** روی منوی استارت برای باز کردن منوی سریع و انتخاب **Windows Terminal (admin)** در ویندوز ۱۱ یا **Windows PowerShell (admin)** در ویندوز ۱۰ از لیست منو.  
+[^2]: برای بررسی وضعیت فعال‌سازی ویندوز ۱۱، به مسیر زیر بروید: <br/> Settings → System → Activation <br/> وضعیت فعال‌سازی و جزئیات روش فعال‌سازی و حساب مایکروسافت و جزئیات مرتبط را مشاهده خواهید کرد.
 
-[^3]: برای بررسی نسخه ویندوز خود: **کلیک راست** روی منوی استارت و انتخاب گزینه **System**. نسخه ویندوز شما در بخش دوم صفحه قابل مشاهده است. تمامی دسورات را می‌توانید با عمل **Copy و paste** دنبال کنید. دستورات را کپی کرده و سپس داخل **CMD یا پاورشل** با عمل **کلیک راست** جای‌گذاری کنید.  
-[^4]: نسخه Home Single Language.
+[^3]: نسخه Home Single Language
 
-[^5]: نسخه Home Country Specific.
+[^4]: نسخه Home Country Specific
 
-[^6]: برای مشاهده وضعیت فعال‌/غیرفعال بودن ویندوز به این مسیر بروید:  
-***Settings → Update & Security → activation menu***
+[این لینک]: https://nirevil.github.io/windows-activation/fa/
+[1]: https://nirevil.github.io/windows-activation/fa/wa/#%D9%85%D8%B1%D8%AD%D9%84%D9%87-%DB%B1-%D8%A8%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF%D9%86-powershell-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%85%D8%AF%DB%8C%D8%B1
+[2]: https://nirevil.github.io/windows-activation/fa/wa/kms#%D8%B1%D9%88%D8%B4-%D8%A8-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-run-box
+[3]: https://nirevil.github.io/windows-activation/fa/wa/kms#%D8%B1%D9%88%D8%B4-%D8%A7%D9%84%D9%81-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%DB%8C%D8%A7%D9%86%D8%A8%D8%B1-%DA%A9%DB%8C%D8%A8%D9%88%D8%B1%D8%AF
