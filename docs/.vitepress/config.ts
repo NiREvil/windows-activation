@@ -254,6 +254,28 @@ export default defineConfig({
               ],
             },
             {
+              text: 'دانلودها و منابع',
+              collapsed: true,
+              items: [
+                {
+                  text: 'دسترسی منطقه‌ای به دانلودهای مایکروسافت',
+                  link: '/fa/wa/bypass_microsoft_geoblocking',
+                },
+                { text: 'تاریخچه تغییرات MAS', link: '/fa/wa/changelog' },
+                { text: 'بررسی وضعیت فعال‌سازی', link: '/fa/wa/check_activation_status' },
+                { text: 'وصله‌های DumbVersion', link: '/fa/wa/dumbversion_patches' },
+                { text: 'دانلود Office C2R', link: '/fa/wa/office_c2r_links' },
+                { text: 'آفیس برای مک', link: '/fa/wa/office_for_mac' },
+                { text: 'نصب‌کننده‌های Office MSI', link: '/fa/wa/office_msi_links' },
+                { text: 'PowerShell در ویندوزهای قدیمی', link: '/fa/wa/powershell-on-legacy-windows' },
+                { text: 'به‌روزرسانی ISO ویندوز', link: '/fa/wa/update-windows-iso' },
+                { text: 'دانلود Windows Server', link: '/fa/wa/windows-server-links' },
+                { text: 'دانلود ویندوز 8', link: '/fa/wa/windows_8_links' },
+                { text: 'دانلود ویندوز ویستا', link: '/fa/wa/windows_vista__links' },
+                { text: 'اخبار MAS', link: '/fa/wa/news' },
+              ],
+            },
+            {
               text: 'پشتیبانی',
               collapsed: true,
               items: [

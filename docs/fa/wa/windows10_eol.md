@@ -23,9 +23,15 @@ editLink: true
 
 ## به‌روزرسانی‌های ESU ویندوز 10
 
-مایکروسافت [به‌روزرسانی‌های امنیتی تمدید شده (ESU)][1] را اعلام کرد که در آن کاربران می‌توانند اشتراک ESU را برای دریافت به‌روزرسانی‌های ویندوز خریداری کنند. این به‌روزرسانی‌ها از نوامبر 2025 شروع به انتشار می‌کنند.
+مایکروسافت [به‌روزرسانی‌های امنیتی تمدیدشده (ESU)][1] را برای ادامه دریافت به‌روزرسانی‌های امنیتی پس از پایان پشتیبانی ویندوز 10 ارائه می‌کند.
 
-می‌توانید از [**گزینه TSforge در MAS**](./index#مرحله-۲)  برای فعال‌سازی 3 سال ESU (اکتبر 2025 تا اکتبر 2028) استفاده کنید.
+### برنامه تجاری ESU (۳ سال)
+
+در نسخه‌های Pro و بالاتر، می‌توان با گزینه [**TSforge در MAS**](./index#مرحله-۲) مجوز تجاری ESU را برای دوره سه‌ساله (اکتبر ۲۰۲۵ تا اکتبر ۲۰۲۸) فعال کرد.
+
+### برنامه ESU مصرف‌کننده (۲ سال)
+
+مایکروسافت برای دستگاه‌های واجد شرایط با نسخه‌های Home، Pro، Pro Education و Pro for Workstations، به‌روزرسانی‌های ESU مصرف‌کننده را تا **۱۲ اکتبر ۲۰۲۷** ارائه می‌کند. روش‌های ثبت‌نام و شرایط واجدین را در [راهنمای فعلی مایکروسافت][16] ببینید.
 
 <br/>
 
@@ -109,27 +115,33 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v EditionID /d IoTE
 
 با این حال، یک جایگزین امیدوارکننده در دسترس است.
 
-در سال 2024، مایکروسافت Windows 11 IoT Enterprise 24H2 (GAC) / IoT Enterprise LTSC 2024 (LTSC) را منتشر کرد که دارای [نیازمندی‌های سخت‌افزاری آرام‌تری][9] است.
+مایکروسافت Windows 11 IoT Enterprise 24H2 و نسخه IoT Enterprise LTSC 2024 را با [نیازمندی‌های سخت‌افزاری آسان‌گیرانه‌تر][9] منتشر کرده است. برای کانال GAC، راهنمای زیر اکنون از Windows 11 25H2 استفاده می‌کند.
 
 شما می‌توانید به طور رسمی این نسخه‌های ویندوز 11 را بدون برآورده کردن نیازمندی‌های سخت‌افزاری معمول، مانند TPM، Secure Boot و UEFI، نصب کنید و همچنان در آینده پشتیبانی مداوم دریافت کنید.
 
-::: details نصب تمیز ویندوز 11 IoT Enterprise (GAC/LTSC) 2024
+::: details نصب تمیز ویندوز 11 IoT Enterprise (GAC 25H2 / LTSC 2024)
 
 ISO نسخه IoT فقط به زبان انگلیسی موجود است، اما نگران نباشید.
 
-- هر ISO [ویندوز 11 24H2][10] (برای GAC) یا [Enterprise LTSC 2024][11] (برای LTSC) را به زبان مورد نظر خود دانلود کنید.
+- هر ISO [ویندوز 11 25H2](./windows_11_links) (برای GAC) یا [Enterprise LTSC 2024](./windows_ltsc_links) (برای LTSC) را به زبان مورد نظر خود دانلود کنید. ISO لازم نیست مخصوص IoT باشد.
 - اگر از ISO زبان انگلیسی نسخه IoT استفاده می‌کنید، [راهنمای نصب تمیز معمولی](./clean_install_windows) را دنبال کنید.
 - اگر از ISO غیر IoT استفاده می‌کنید، برای نصب نسخه IoT از ابتدا، [روش PID.txt](./clean_install_windows#پشتیبانی-نشده) را دنبال کنید.
 
-از طرف دیگر، می‌توانید هر فایل ISO ویندوز 11 24H2 (برای GAC) یا Enterprise LTSC 2024 (برای LTSC) را با [Rufus](./clean_install_windows#بووت) نصب کنید و پس از اتمام نصب، می‌توانید از گزینه تغییر نسخه در MAS برای تغییر نسخه به IoT Enterprise استفاده کنید و از پشتیبانی رسمی روی سخت‌افزار پشتیبانی‌نشده لذت ببرید.
+از طرف دیگر، می‌توانید ISO ویندوز 11 25H2 یا Enterprise LTSC 2024 را با [Rufus](./clean_install_windows#بووت) نصب کنید و سپس با گزینه تغییر نسخه در MAS به IoT Enterprise بروید.
 
 :::
 
-::: details ارتقاء نسخه‌های ویندوز 10 Home، Pro و غیره به Windows 11 IoT Enterprise (GAC/LTSC) 2024 با حفظ فایل‌ها و برنامه‌ها
+::: details ارتقاء به Windows 11 IoT Enterprise (GAC 25H2 / LTSC 2024) با حفظ فایل‌ها و برنامه‌ها
 
 نسخه IoT فقط به زبان انگلیسی موجود است، اما نگران نباشید.
 
-- هر ISO [ویندوز 11 24H2][10] (برای GAC) یا [Enterprise LTSC 2024][11] (برای LTSC) را با **همان زبان و معماری ویندوز** دانلود کنید.
+::: warning محدودیت ارتقاء LTSC
+
+ارتقاء ویندوز 11 نسخه 24H2 یا 25H2 به IoT Enterprise LTSC 2024 با مراحل زیر انجام نمی‌شود. ابتدا باید از ISO ماهانه به‌روزشده LTSC 2024 استفاده کنید. برای این کار، [ISO را به‌صورت دستی به‌روزرسانی کنید](./update-windows-iso).
+
+:::
+
+- هر ISO [ویندوز 11 25H2](./windows_11_links) (برای GAC) یا [Enterprise LTSC 2024](./windows_ltsc_links) (برای LTSC) را با **همان زبان و معماری ویندوز** دانلود کنید. ISO لازم نیست مخصوص IoT باشد.
 - برای بررسی معماری ویندوز نصب شده، Powershell را با حالت ادمین باز کنید و دستور زیر را وارد کنید:
 
 ```powershell
@@ -167,13 +179,13 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v EditionID /d IoTE
 ::: danger نکات مهم
 
 - بسیاری از ابزارها می‌توانند به شما اجازه دهند ویندوز 11 را نصب کنید اگر سخت‌افزار پشتیبانی نشود و به‌روزرسانی‌های ماهانه به خوبی کار کنند. با این حال، به‌روزرسانی‌های ویژگی سالانه در صورت عدم برآورده شدن نیازمندی‌های سخت‌افزاری، نصب نخواهند شد.
-- به همین دلیل است که نسخه‌های IoT (24H2/2024) ذکر شده‌اند تا بتوانید از پشتیبانی رسمی در ارتقاءهای ویژگی آینده برخوردار شوید.
+- به همین دلیل نسخه‌های IoT (25H2/2024) معرفی شده‌اند تا در ارتقاءهای ویژگی آینده از پشتیبانی رسمی برخوردار شوید.
 - نسخه‌های LTSC به طور پیش‌فرض برنامه‌های فروشگاه را نصب نمی‌کنند. با این حال، اگر از GAC به LTSC ارتقا دهید، تمام برنامه‌های فروشگاه شما حفظ خواهند شد. در مقابل، اگر نصب تمیز ویندوز LTSC را انجام دهید، برنامه‌های فروشگاه نصب نخواهند شد. برای دستورالعمل‌های نحوه نصب دستی آنها، لطفاً به این [صفحه][6] مراجعه کنید.
-- ویندوز 11 24H2 / 2024 به پردازنده‌هایی نیاز دارد که از دستورالعمل‌های SSE4.2 و POPCNT پشتیبانی کنند.
+- ویندوز 11 25H2 / 2024 به پردازنده‌هایی نیاز دارد که از دستورالعمل‌های SSE4.2 و POPCNT پشتیبانی کنند.
 - نسخه‌های IoT از نظر [باینری با نسخه‌های Enterprise یکسان هستند][12]. تفاوت در لایسنس است. شما می‌توانید از آن به خوبی در یک دستگاه با کاربرد عمومی استفاده کنید.
 
 - برای آشنایی با مزایا و معایب LTSC، [اینجا][8] کلیک کنید.
-- شما می‌توانید نسخه‌های [رسماً پشتیبانی شده][13] ویندوز 11 24H2 IoT را روی سیستمی بدون TPM نصب کنید؛ با این حال، برخی از بازی‌ها ممکن است به شما اجازه ندهند اگر سیستم شما در ویندوز 11 فاقد TPM باشد، بازی کنید. در این صورت، باید با ویندوز 10 بمانید.
+- می‌توانید نسخه‌های IoT ویندوز 11 25H2 را که [رسماً پشتیبانی می‌شوند][13] روی سیستمی بدون TPM نصب کنید؛ با این حال، برخی بازی‌ها ممکن است روی ویندوز 11 بدون TPM اجرا نشوند. در این صورت، استفاده از ویندوز 10 را در نظر بگیرید.
 
 :::
 
@@ -189,12 +201,13 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v EditionID /d IoTE
 [2]: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro
 [3]: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021
 [4]: https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021
-[5]: https://massgrave.dev/windows_ltsc_links
-[6]: https://massgrave.dev/windows_ltsc_links#microsoft-store-app-installation-on-ltsc
+[5]: ./windows_ltsc_links
+[6]: ./windows_ltsc_links#microsoft-store-app-installation-on-ltsc
 [7]: https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/Overview
-[8]: https://massgrave.dev/windows_ltsc_links#what-is-ltsc-and-is-it-the-right-choice-for-you
+[8]: ./windows_ltsc_links#what-is-ltsc-and-is-it-the-right-choice-for-you
 [9]: https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/Hardware/System_Requirements?tabs=Windows11LTSC#optional-minimum-requirements
-[10]: https://massgrave.dev/windows_11_links
-[11]: https://massgrave.dev/windows_ltsc_links
+[10]: ./windows_11_links
+[11]: ./windows_ltsc_links
 [12]: https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/Overview
 [13]: https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/Hardware/System_Requirements?tabs=Windows11LTSC#optional-minimum-requirements
+[16]: https://support.microsoft.com/en-us/windows/windows-10-consumer-extended-security-updates-esu-program-33e17de9-36b3-43bb-874d-6c53d2e4bf42
