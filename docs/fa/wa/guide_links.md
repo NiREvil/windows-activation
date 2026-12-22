@@ -16,7 +16,7 @@ date: 2024-06-09
 
 - [به‌روزرسانی‌های ویندوز 10 پس از پایان عمر](./windows10_eol)
 - [لایسنس آفیس اصلی نیست](./office-license-is-not-genuine)
-- [دور زدن محدودیت جغرافیایی روسیه][1]
+- [راهنمای دسترسی منطقه‌ای به دانلودهای مایکروسافت](./bypass_microsoft_geoblocking)
 - [تعمیر رجیستری WPA](./fix-wpa-registry)
 - [مشکل سرورهای لایسنس](./licensing-servers-issue)
 - [مشکلات ناشی از اسپوفرهای بازی](./issues_due_to_gaming_spoofers)
@@ -29,5 +29,3 @@ date: 2024-06-09
 - [نصب تمیز ویندوز](./clean_install_windows)
 
 <hr/>
-
-[1]: https://gravesoft.dev/bypass-russian-geoblock

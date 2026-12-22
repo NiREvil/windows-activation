@@ -81,7 +81,7 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v EditionID /d Ente
 
 #### ویندوز سرور
 
-تبدیل رسمی پشتیبانی می‌شود. [راهنمای مایکروسافت][4] را ببینید یا از [اسکریپت MAS](./intro#مرحله-۲) استفاده کنید.
+تبدیل رسمی پشتیبانی می‌شود. [راهنمای مایکروسافت][4] را ببینید یا از [اسکریپت MAS](./index#مرحله-۲) استفاده کنید.
 
 ### افزایش دوره ارزیابی
 
@@ -113,8 +113,8 @@ slmgr /rearm
 
 
 [1]: https://www.microsoft.com/en-us/evalcenter
-[2]: https://massgrave.dev/windows_ltsc_links
-[3]: https://msdl.gravesoft.dev/
+[2]: ./windows_ltsc_links
+[3]: https://massgrave.dev/msdl
 [4]: https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-conversion-options
-[5]: https://gravesoft.dev/fix-wpa-registry
+[5]: ./fix-wpa-registry
 [6]: https://github.com/NiREvil/windows-activation/discussions

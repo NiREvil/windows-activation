@@ -20,13 +20,14 @@ editLink: true
 ## دانلود ویندوز
 -  [ویندوز 11](./windows_11_links)
 -  [ویندوز 10](./windows_10_links)
+-  [ویندوز 8](./windows_8_links)
 -  [ویندوز 10 / 11 Enterprise **LTSC**](./windows_ltsc_links)
 -  [ویندوز ARM64](./windows_arm_links)
 -  [ویندوز 8.1](./windows_8.1_links)
 -  [ویندوز 7](./windows_7_links)
 -  [ویندوز ویستا][winvist]
 -  [ویندوز XP](./windows_xp_links)
--  [ویندوز سرور][winserv]
+-  [ویندوز سرور](./windows-server-links)
 -  ویندوز اینسایدر [10-11][1] - [سرور][2] / برای دانلود نیاز به [ثبت نام][3] است.
 
 ## دانلود آفیس
@@ -35,8 +36,8 @@ editLink: true
 
 -  [نصب کننده‌های Office C2R][4] 🤍 (O365 / 2024 / 2021 / 2019 / 2016 / 2013)
 -  [نصب سفارشی Office C2R][5] (O365 / 2024 / 2021 / 2019 / 2016)
--  [Office MSI VL (نسخه‌های قدیمی)][winmsi] (2016 / 2013 / 2010 / 2007)
--  [آفیس برای **مک**][winmac]
+-  [Office MSI VL (نسخه‌های قدیمی)](./office_msi_links) (2016 / 2013 / 2010 / 2007)
+-  [آفیس برای **مک**](./office_for_mac)
 
 <br/>
 
@@ -46,6 +47,8 @@ editLink: true
 
 - [نصب تمیز ویندوز](./clean_install_windows)
 - [ارتقاء تعمیری درجا (حفظ فایل‌ها و برنامه‌ها)](./in-place_repair_upgrade)
+- [به‌روزرسانی فایل ISO ویندوز](./update-windows-iso)
+- [راهنمای منطقه‌ای دانلود آفیس](./bypass_microsoft_geoblocking)
 - [ویندوز 11 روی سخت‌افزار پشتیبانی‌نشده](./clean_install_windows#ویندوز-11-روی-سختافزار-پشتیبانی-نشده#پشتیبانی-نشده)
 - [لیست نسخه‌ها در حین نصب ویندوز](./clean_install_windows#لیست-نسخهها-در-حین-نصب-ویندوز)
 - [به‌روزرسانی‌های ویندوز 10 پس از پایان عمر](./windows10_eol)
@@ -152,8 +155,8 @@ ISO مصرف‌کننده شامل تمام نسخه‌ها مانند Home، Pr
 [1]: https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso
 [2]: https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver
 [3]: https://www.microsoft.com/en-us/windowsinsider/getting-started
-[4]: https://gravesoft.dev/office_c2r_links
-[5]: https://gravesoft.dev/office_c2r_custom
+[4]: ./office_c2r_links
+[5]: ./office_c2r
 [6]: https://www.microsoft.com/en-us/software-download
 [7]: https://visualstudio.microsoft.com/subscriptions/
 [8]: https://learn.microsoft.com/en-us/licensing/vlsc-faqs-home-page
@@ -168,14 +171,14 @@ ISO مصرف‌کننده شامل تمام نسخه‌ها مانند Home، Pr
 [17]: https://my.visualstudio.com/Downloads
 [18]: https://www.microsoft.com/en-us/software-download/windows11
 [19]: https://www.microsoft.com/en-us/software-download/windows10
-[win11]: https://massgrave.dev/windows_11_links
-[win10]: https://massgrave.dev/windows_10_links
-[winen]: https://massgrave.dev/windows_ltsc_links
-[winarm]: https://massgrave.dev/windows_arm_links
-[win8]: https://massgrave.dev/windows_8.1_links
-[win7]: https://massgrave.dev/windows_7_links
-[winvist]: https://massgrave.dev/windows_vista__links
-[winxp]: https://massgrave.dev/windows_xp_links
-[winserv]: https://massgrave.dev/windows_server_links
-[winmsi]: https://massgrave.dev/office_msi_links
-[winmac]: https://massgrave.dev/office_for_mac
+[win11]: ./windows_11_links
+[win10]: ./windows_10_links
+[winen]: ./windows_ltsc_links
+[winarm]: ./windows_arm_links
+[win8]: ./windows_8.1_links
+[win7]: ./windows_7_links
+[winvist]: ./windows_vista__links
+[winxp]: ./windows_xp_links
+[winserv]: ./windows-server-links
+[winmsi]: ./office_msi_links
+[winmac]: ./office_for_mac
