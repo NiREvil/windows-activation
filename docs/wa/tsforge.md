@@ -24,7 +24,7 @@ head:
 -   This activation is permanent until a Windows reinstall or a major feature upgrade (not to be confused with small enablement upgrades or monthly cumulative updates).  
 -   This activation method **Doesn't modify any Windows components and doesn't install any new files.**   
 -   Once the system is activated, hardware can be changed arbitrarily without triggering de-activation.  
--   Internet is not required for ZeroCID or KMS4k, but it is required for StaticCID. The script uses the StaticCID method from Windows 10 20H1 (19041) and later versions.   
+-   Internet is not required for ZeroCID or KMS4k, but it is required for StaticCID. MAS uses StaticCID on Windows 11 24H2 (build 26100) and later.
 -   This activation method can activate any of the following products if a phone license is available and licensing is managed by the system's SPP. For example,   
     *   Windows Vista and later
     *   Windows Server 2008 and later
@@ -139,6 +139,12 @@ This activation method can activate any of the following products if a phone lic
   - Windows Server 2008 and later
   - Office 2010 and later
 
+::: info Windows 10 Consumer ESU
+
+The two-year Consumer ESU program uses CLIP licensing rather than SPP and is not supported by TSforge. Commercial Windows 10 ESU remains supported.
+
+:::
+
 ::: tip Note
 
 - All architectures (x86, x64 and arm64) are supported.
@@ -250,7 +256,7 @@ a797d61e-1475-470b-86c8-f737a72c188d   StarterN
   - WLMS service protects the SPPSVC service and prevents it from stopping. Although permanent activation license is available, its officially not supported.
 - **Server Azure Datacenter (ServerTurbine) edition**
   - It does not support activation on non-azure systems.
-- **Windows 10 Consumer ESU (1 Year)**
+- **Windows 10 Consumer ESU (2 Years)**
   - Its licensing is based on CLIP, not SPP.
   - You can activate commercial ESU for 3 years on Pro and higher level editions with TSforge.
  

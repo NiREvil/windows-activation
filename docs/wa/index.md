@@ -24,7 +24,9 @@ head:
 
 # Welcome to the ultimate guide for activating Windows and Office
 
-> All-in One, This comprehensive guide walks you through reliable, open-source methods — like HWID, KMS, TSforge, and more to activate your `Windows` and `Office` safely and permanently in under 40–seconds. Includes troubleshooting tips and detailed comparisons.
+> This guide explains the activation methods supported by Microsoft Activation Scripts (MAS), with practical instructions, troubleshooting, and comparisons.
+
+**Latest MAS release:** v3.14 (11-Nov-2026). Check the [official release sources](https://github.com/massgravel/Microsoft-Activation-Scripts) for the current version.
 
 <br/>
 
@@ -50,12 +52,14 @@ For a quick overview, here is a summary of the activation methods available:
 
 | Activation Type | Supported Product      | Activation Period                | Internet Needed?      | More Info               |
 | :-------------: | :--------------------- | :------------------------------- | :-------------------- | :---------------------- |
-|    **HWID**     | Windows 10-11          | Permanent                        | Yes                   | [Details](./hwid)       |
-|     **KMS**     | Windows 10-11          | 180 Days (Manual)                | Yes                   | [Details](./kms)        |
-|    **Ohook**    | Office                 | Permanent                        | No                    | [Details](./ohook)                     |
-|   **TSforge**   | Windows / ESU / Office | Permanent                        | Yes (on build 19041+) | [Details](./tsforge)    |
-|    **KMS38**    | Windows 10-11-Server   | Until 2038                       | No                    | [Details](./kms38)      |
-| **Online KMS**  | Windows / Office       | 180 Days (Lifetime with Renewal) | Yes                   | [Details](./online_kms) |
+| **HWID** | Windows 10-11 | Permanent | Yes | [Details](./hwid) |
+| **Ohook** | Office | Permanent | No | [Details](./ohook) |
+| **TSforge** | Windows / ESU / Office | Permanent* | Only for StaticCID | [Details](./tsforge) |
+| **Online KMS** | Windows / Office | 180 days (renewable) | Yes | [Details](./online_kms) |
+
+KMS38 remains available in the [legacy documentation](./kms38). For the latest methods, use the official MAS release.
+
+*TSforge activation remains until Windows is reinstalled or receives a major feature upgrade; monthly cumulative updates do not remove it.*
 
 <p style="text-align: center;">
   For a detailed comparison of all methods, check out the <a href="./chart">Activation Methods Chart</a>.</p>

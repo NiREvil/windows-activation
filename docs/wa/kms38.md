@@ -2,18 +2,20 @@
 layout: doc
 outline: deep
 title: 'KMS38 Activation'
-description: 'Discover KMS38 Activation – a secure, open-source solution for activating Windows and Office products.'
+description: 'Legacy KMS38 documentation and compatibility notes for older Windows builds.'
 date: 2025-04-06
 editLink: true
 ---
 
 # KMS38 Activation
 
-> Discover KMS38 Activation – a secure, open-source solution for activating Windows and Office products.
->
-> KMS38 provides offline activation for Windows 10/11 and Server (build 14393+) with validity until 2038, without leaving any files on your system.
->
-> Learn how this clever method extends Microsoft's KMS technology for permanent offline activation.
+::: danger KMS38 is deprecated
+
+KMS38 was removed from the current MAS release. Starting with build 26040, feature or in-place upgrades no longer carry the remaining KMS grace period forward, and it does not work on Windows builds **26100.7019 and newer**. Use a currently supported method instead.
+
+This page is retained as legacy documentation for older builds. The [archived KMS38 script](https://github.com/massgravel/Microsoft-Activation-Scripts/blob/ab6b572af940fa0ea4255b327eb6f69a274d6725/MAS/Separate-Files-Version/Activators/KMS38_Activation.cmd) is available for reference.
+
+:::
 
 ::: tip Overview
 
@@ -183,13 +185,11 @@ editLink: true
 
 :::
 
-## How to remove kms38
+## How to remove KMS38
 
-::: danger How to remove KMS38
+::: info Removing an existing activation
 
-- In AEG, go to KMS38 Activation and apply the Remove KM38 Protection option.
-- After that, In MAS, go to Troubleshoot and apply the Fix Licensing option.
-  - Done ✔️
+In MAS, open Troubleshoot and select **Fix Licensing** to remove an existing KMS38 activation.
 
 :::
 

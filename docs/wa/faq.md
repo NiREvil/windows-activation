@@ -39,8 +39,8 @@ Choose the Ohook activation method within MAS.
 
 <br/>
 
-#### How to receive security updates for Windows 10 after October 2025?
-You can use [TSforge option in MAS](index#step2) to activate 3 Years ESU (Oct 2025 to Oct 2028). [More info](./windows10_eol).
+#### How can I receive security updates for Windows 10 after October 2025?
+Microsoft's Consumer ESU program provides eligible Windows 10 users with updates through October 12, 2027. See the [Windows 10 end-of-life guide](./windows10_eol) for Microsoft's enrollment options and details about the separate commercial program.
 
 <br/>
 
@@ -54,17 +54,15 @@ See our [troubleshooting guide](./troubleshoot) for common solutions.
 
 ### Is MAS safe? How do I know it’s not malware?
 
-MAS is fully open-source, with over 140K stars on [GitHub][1] and millions of users worldwide. You can inspect the [batch files][8] in any text editor, or use this ai's for code review.
-
-[Gemini] - [Jules] - [Claude] - [ChatGPT] - [Grok] - [Perplexity] - [Qwen] - [GenSpark]
+MAS is open source. You can inspect its [batch files][8] in a text editor and review the project's [source repository][1].
 
 If you prefer, you can also perform manual activation — see [this guide](./manual_hwid_activation).
 
 <br/>
 
-### How can I remove HWID, Ohook, TSforge, KMS38, or Online KMS activations?
+### How can I remove existing HWID, Ohook, TSforge, KMS38, or Online KMS activations?
 
-MAS uses different activation methods, see the link below for removal instructions for each one:  
+See the links below for removal instructions. KMS38 is a legacy method and is no longer included in current MAS releases.
 
 - [❌Remove HWID](./hwid#how-to-remove-hwid)
 - [❌Remove Ohook](./ohook#how-to-remove-ohook)
@@ -82,8 +80,10 @@ MAS uses different activation methods, see the link below for removal instructio
 A digital license is stored on Microsoft's servers and tied to your hardware. It `cannot be removed` in the traditional sense. A major hardware change (like the motherboard) will invalidate it. To return to an unactivated state, you can install a generic KMS key. [Extended hwid details](./hwid#how-to-remove-hwid)
 
 
-- **Online KMS / Ohook / KMS38:**
-Use the corresponding `Uninstall` or `Remove` option within the [MAS script](./index#step2) menu, then run the "Fix Licensing" option from the Troubleshoot menu. [Online KMS Details](./online_kms#how-to-remove-online-kms) and [KMS38 details](./kms38#how-to-remove-kms38)
+- **Online KMS / Ohook:**
+Use the corresponding `Uninstall` or `Remove` option within the [MAS script](./index#step2) menu, then run the "Fix Licensing" option from the Troubleshoot menu. [Online KMS details](./online_kms#how-to-remove-online-kms)
+- **KMS38:**
+For an existing KMS38 activation, use the "Fix Licensing" option in the MAS Troubleshoot menu. See the [legacy KMS38 documentation](./kms38#how-to-remove-kms38).
 
 
 - **TSforge:**
@@ -185,6 +185,10 @@ No. [Python in Excel][4] is a cloud feature for Microsoft 365 subscribers.
 
 Simply re-run the Ohook activation from the latest MAS version.
 
+### Office asks me to sign in because stored credentials are out of date. What should I do?
+
+Sign out of Office, run the latest MAS version, then sign in again if needed. If the message remains, see the [troubleshooting guide](./troubleshoot).
+
 <br/>
 
 ## Other Common Questions
@@ -233,7 +237,7 @@ At the moment, we don't need any help with coding.
 
 [1]: https://github.com/massgravel/Microsoft-Activation-Scripts
 [2]: https://www.microsoft.com/en-us/microsoft-365/microsoft-copilot
-[3]: https://gravesoft.dev/bypass-russian-geoblock
+[3]: https://massgrave.dev/bypass_microsoft_geoblocking
 [4]: https://support.microsoft.com/en-us/office/introduction-to-python-in-excel-55643c2e-ff56-4168-b1ce-9428c8308545
 [5]: https://github.com/NiREvil/windows-activation/discussions
 [6]: mailto:dianashariati.cl@gmail.com

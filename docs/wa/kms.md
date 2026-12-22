@@ -1,32 +1,32 @@
 ---
 layout: doc
 outline: deep
-title: 'Official KMS Activation Guide'
-description: 'Step-by-step guide to activating Windows using the official KMS method for volume licensing.'
+title: 'KMS Activation Guide'
+description: 'Information about KMS activation for properly licensed volume products.'
 date: 2025-05-04
 editLink: true
 head:
   - - meta
     - name: description
-      content: Activate Windows 10, 11 and Microsoft Office safely using the KMS method. Official, renewable every 180 days, and file-free.
+      content: Information about organization-managed KMS activation for volume-licensed Windows and Office products.
   - - meta
     - name: keywords
       content: KMS, Windows activation, Office activation, Windows 10, Windows 11, volume license, activate Office 2021, digital license
   - - meta
     - property: og:title
-      content: Activate Windows Using the Official KMS Method
+      content: KMS Activation for Volume-Licensed Products
   - - meta
     - property: og:description
-      content: A complete guide to activating Windows using the secure, renewable KMS method.
+      content: Use a KMS host provided by your organization's licensing administrator.
 ---
 
 # KMS Activation guide
 
-### Official KMS Activation Guide — 180 Days, Renewable
+### KMS for volume-licensed products
 
-> This guide walks you through activating Windows for <Badge type="tip" text="180 Days" /> using Microsoft’s official Key Management Service <Badge type="tip" text="KMS" /> method
-> 
-> It is a safe and trusted activation approach for volume-licensed products, and can be renewed indefinitely.
+> KMS is intended for organizations with volume licensing. Use only a KMS host provided by your organization's administrator. Public KMS hosts are not Microsoft activation servers and are not an official MAS method.
+
+For the MAS-supported Online KMS method, see the [Online KMS guide](./online_kms).
 
 <br/>
 
@@ -219,10 +219,10 @@ Please select one of the **"license keys"** from the list that "matches your ver
 
 ## Step 3. Set the KMS Server Address
 
-Next, point your system to a public KMS server. Run this command:
+Next, point your system to the KMS host provided by your organization. Replace `kms.example.org` with that host:
 
 ```reg
-slmgr /skms kms8.msguides.com
+slmgr /skms kms.example.org
 ```
 
 <p align="center">

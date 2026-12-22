@@ -16,7 +16,7 @@ The script should tell you which guide you need to follow. If you are unsure, we
 
 - [Windows 10 Updates After End-Of-Life](./windows10_eol)
 - [Office License Is Not Genuine](./office-license-is-not-genuine)
-- [Bypass Russian Geoblock][1]
+- [Download problems in sanctioned regions][1]
 - [Fix WPA Registry](./fix-wpa-registry)
 - [Licensing Servers Issue](./licensing-servers-issue)
 - [Issues Due To Gaming Spoofers](./issues_due_to_gaming_spoofers)
@@ -30,4 +30,4 @@ The script should tell you which guide you need to follow. If you are unsure, we
 
 <hr/>
 
-[1]: https://gravesoft.dev/bypass-russian-geoblock
+[1]: https://massgrave.dev/bypass_microsoft_geoblocking
