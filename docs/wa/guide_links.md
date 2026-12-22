@@ -30,4 +30,4 @@ The script should tell you which guide you need to follow. If you are unsure, we
 
 <hr/>
 
-[1]: https://massgrave.dev/bypass_microsoft_geoblocking
+[1]: ./bypass_microsoft_geoblocking

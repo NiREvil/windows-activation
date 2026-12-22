@@ -16,7 +16,7 @@ editLink: true
 
 :::
 
-If downloading Office is blocked in your region, see the current [regional download guidance](https://massgrave.dev/bypass_microsoft_geoblocking).
+If downloading Office is blocked in your region, see the [regional download guidance](./bypass_microsoft_geoblocking).
 
 <br/>  
 
@@ -74,7 +74,7 @@ If downloading Office is blocked in your region, see the current [regional downl
 -  [YAOCTRU][7] (Office Downloader) & [YAOCTRI][8] (Office Installer)
 -  [Office Tool Plus][9].  
 
-[1]: https://massgrave.dev/office_c2r_links
+[1]: ./office_c2r_links
 [2]: https://gitlab.com/-/project/11037551/uploads/f49f0d69e0aaf92e740a1f694d0438b9/OfficeScrubber_14.zip
 [3]: https://officecdn.microsoft.com/pr/wsus/setup.exe
 [4]: https://config.office.com/deploymentsettings

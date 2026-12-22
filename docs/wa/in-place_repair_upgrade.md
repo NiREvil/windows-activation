@@ -65,7 +65,7 @@ In-place repair upgrade using Windows ISO file is a good way to fix system error
 
 ::: info Windows 11 LTSC 2024
 
-If Windows 11 LTSC 2024 is already up to date, an in-place repair upgrade requires the latest monthly updated ISO. Microsoft does not provide updated LTSC ISOs, so [update the ISO manually](https://massgrave.dev/update-windows-iso) before continuing.
+If Windows 11 LTSC 2024 is already up to date, an in-place repair upgrade requires the latest monthly updated ISO. Microsoft does not provide updated LTSC ISOs, so [update the ISO manually](./update-windows-iso) before continuing.
 
 :::
 

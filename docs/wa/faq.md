@@ -237,7 +237,7 @@ At the moment, we don't need any help with coding.
 
 [1]: https://github.com/massgravel/Microsoft-Activation-Scripts
 [2]: https://www.microsoft.com/en-us/microsoft-365/microsoft-copilot
-[3]: https://massgrave.dev/bypass_microsoft_geoblocking
+[3]: ./bypass_microsoft_geoblocking
 [4]: https://support.microsoft.com/en-us/office/introduction-to-python-in-excel-55643c2e-ff56-4168-b1ce-9428c8308545
 [5]: https://github.com/NiREvil/windows-activation/discussions
 [6]: mailto:dianashariati.cl@gmail.com
