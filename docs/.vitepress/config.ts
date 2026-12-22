@@ -133,6 +133,25 @@ export default defineConfig({
               ],
             },
             {
+              text: 'Downloads and Reference',
+              collapsed: true,
+              items: [
+                { text: 'Office C2R Downloads', link: '/wa/office_c2r_links' },
+                { text: 'Office MSI Installers', link: '/wa/office_msi_links' },
+                { text: 'Office for Mac', link: '/wa/office_for_mac' },
+                { text: 'Windows Server Downloads', link: '/wa/windows-server-links' },
+                { text: 'Windows 8 Downloads', link: '/wa/windows_8_links' },
+                { text: 'Windows Vista Downloads', link: '/wa/windows_vista__links' },
+                { text: 'Update a Windows ISO', link: '/wa/update-windows-iso' },
+                { text: 'DumbVersion Patches', link: '/wa/dumbversion_patches' },
+                { text: 'PowerShell on Legacy Windows', link: '/wa/powershell-on-legacy-windows' },
+                { text: 'Check Activation Status', link: '/wa/check_activation_status' },
+                { text: 'Regional Download Guidance', link: '/wa/bypass_microsoft_geoblocking' },
+                { text: 'MAS Changelog', link: '/wa/changelog' },
+                { text: 'MAS News', link: '/wa/news' },
+              ],
+            },
+            {
               text: 'Support',
               collapsed: true,
               items: [

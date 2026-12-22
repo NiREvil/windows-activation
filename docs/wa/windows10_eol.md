@@ -137,7 +137,7 @@ The IoT edition is available in English language only, but don't worry.
 
 ::: warning LTSC upgrade limitation
 
-Upgrading Windows 11 24H2 or 25H2 to IoT Enterprise LTSC 2024 using the steps below will not work. Use the latest monthly updated LTSC 2024 ISO instead. Microsoft does not provide updated LTSC ISOs, so you must [update the ISO manually](https://massgrave.dev/update-windows-iso) first.
+Upgrading Windows 11 24H2 or 25H2 to IoT Enterprise LTSC 2024 using the steps below will not work. Use the latest monthly updated LTSC 2024 ISO instead. Microsoft does not provide updated LTSC ISOs, so you must [update the ISO manually](./update-windows-iso) first.
 
 :::
 

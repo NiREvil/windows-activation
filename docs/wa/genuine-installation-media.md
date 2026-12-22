@@ -21,6 +21,7 @@ editLink: true
 -  [Windows 10](./windows_10_links)
 -  [Windows 10 / 11 Enterprise **LTSC**](./windows_ltsc_links)
 -  [Windows ARM64](./windows_arm_links)
+-  [Windows 8](./windows_8_links)
 -  [Windows 8.1](./windows_8.1_links)
 -  [Windows 7](./windows_7_links)
 -  [Windows Vista][winvist]
@@ -30,7 +31,7 @@ editLink: true
 
 ## Download Office
 
-Activation with [MAS](./index#step2) is required after the installation of Office.
+Use a valid license for the Office edition you install. On Windows, see the [MAS guide](./index#step2); for Mac, sign in with the Microsoft account associated with your license.
 
 -  [Office C2R Installers][4] 🤍 (O365, 2024, 2021, 2019, 2016, 2013)
 -  [Office C2R Custom Install][5] (O365, 2024, 2021, 2019, 2016)
@@ -48,6 +49,7 @@ Activation with [MAS](./index#step2) is required after the installation of Offic
 - [Windows 11 on Unsupported Hardware](./clean_install_windows#windows-11-on-unsupported-hardware)
 - [Edition List During Windows Installation](./clean_install_windows#edition-list-during-windows-installation)
 - [Windows 10 Updates After End-Of-Life](./windows10_eol)
+- [Update a Windows ISO](./update-windows-iso)
 
 #### Why are we hosting files on our server when we can download them from Microsoft?
 
@@ -151,8 +153,8 @@ File name: en-uk_windows_10_enterprise_ltsc_2019_x64_dvd_723dfbc1.iso
 [1]: https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso
 [2]: https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver
 [3]: https://www.microsoft.com/en-us/windowsinsider/getting-started
-[4]: https://massgrave.dev/office_c2r_links
-[5]: https://massgrave.dev/office_c2r_custom
+[4]: ./office_c2r_links
+[5]: ./office_c2r
 [6]: https://www.microsoft.com/en-us/software-download
 [7]: https://visualstudio.microsoft.com/subscriptions/
 [8]: https://learn.microsoft.com/en-us/licensing/vlsc-faqs-home-page
@@ -173,9 +175,9 @@ File name: en-uk_windows_10_enterprise_ltsc_2019_x64_dvd_723dfbc1.iso
 [winarm]: https://massgrave.dev/windows_arm_links
 [win8]: https://massgrave.dev/windows_8.1_links
 [win7]: https://massgrave.dev/windows_7_links
-[winvist]: https://massgrave.dev/windows_vista__links
+[winvist]: ./windows_vista__links
 [winxp]: https://massgrave.dev/windows_xp_links
-[winserv]: https://massgrave.dev/windows_server_links
-[winmsi]: https://massgrave.dev/office_msi_links
-[winmac]: https://massgrave.dev/office_for_mac
+[winserv]: ./windows-server-links
+[winmsi]: ./office_msi_links
+[winmac]: ./office_for_mac
 [FDM]: https://www.freedownloadmanager.org
