@@ -13,8 +13,8 @@ To create a pre-activated Windows installation ISO, do the following:
 -   Extract the `$OEM$` folder to the desktop using the MAS script.  
 -   Copy the `$OEM$` folder to the `sources` folder in the Windows installation media (ISO or USB).  
 -   The directory will appear like this: `\sources\$OEM$` in your altered ISO or on your bootable USB drive.  
--   Now use this ISO or bootable USB drive to install Windows, it will either already be activated (KMS38) as soon as it boots or will self-activate (HWID or Online KMS) at the first internet contact.
--   You can check [here][1] for activation method details.  
+-   Now use this ISO or bootable USB drive to install Windows. It may be activated with TSforge as soon as setup completes, or self-activate with HWID or Online KMS at the first internet connection.
+-   See the [activation guide](./index) for method details.
 
 ::: info  NOTE
 
@@ -45,7 +45,17 @@ To create a pre-activated Windows installation ISO, do the following:
 
 </br>    
 
+## TSforge
+
+- When using TSforge activation, Windows, ESU, or preinstalled Office can be activated immediately without an internet connection.
+
 ## KMS38 - Server Cor/Acor  
+
+::: warning Legacy instructions
+
+KMS38 has been removed from current MAS releases and no longer works on Windows builds 26100.7019 and newer. Keep the following instructions only for older compatible systems.
+
+:::
 
 -   Windows Server Cor/Acor (No GUI) editions don't have the `clipup.exe` file.
 -   To KMS38 activate it, you need to download the missing `ClipUp.exe` file from [app.box.com/s/....][4].  
@@ -75,13 +85,12 @@ To create a pre-activated Windows installation ISO, do the following:
 ::: details  Click here to see the details
 
 - **HWID:** A digital license is stored on Microsoft's servers and tied to your hardware. It cannot be "removed" in the traditional sense. A major hardware change (like the motherboard) will invalidate it.  To return to an unactivated state, you can install a generic KMS key.  [Extended details](./en/hwid)
-- **Online KMS / Ohook / KMS38:** Use the corresponding "Uninstall" or "Remove" option within the MAS script menu, then run the "Fix Licensing" option from the Troubleshoot menu.  [KMS details](./en/kms) and [KMS38 details](./en/kms38) 
+- **Online KMS / Ohook:** Use the corresponding "Uninstall" or "Remove" option within the MAS script menu, then run the "Fix Licensing" option from the Troubleshoot menu. [Online KMS details](./online_kms)
+- **KMS38:** Use the "Fix Licensing" option from the MAS Troubleshoot menu. [Legacy KMS38 details](./kms38)
 - **TSforge:** This method only appends data and doesn't install files. To reset it, simply run the "Fix Licensing" option from the Troubleshoot menu in the MAS script.  [TSforge details](./en/tsforge)  
 
 :::
 
-
-[1]: https://github.com/NiREvil/windows-activation   
 
 [2]: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/add-a-custom-script-to-windows-setup?view=windows-11#windows-setup-scripts   
 

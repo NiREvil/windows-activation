@@ -23,4 +23,4 @@ Reach out to us on [Discord][3]
 
 [1]: https://github.com/NiREvil/windows-activation/discussions
 [2]: mailto:dianashariati.cl@gmail.com
-[3]: https://discord.gg/yJ8phEmbw9
+[3]: https://discord.gg/j2yFsV5ZVC

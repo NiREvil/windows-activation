@@ -49,15 +49,14 @@ editLink: true
 
 **Change activation method:**
 
-For builds 19041 and later, the script automatically selects StaticCID (requires an internet connection). If no internet connection is detected, it automatically switches to the KMS4k method.  
-For builds earlier than 19041, the script automatically selects ZeroCID.
+StaticCID requires an internet connection. MAS uses it on Windows 11 24H2 (build 26100) and later; if no connection is available, the script can fall back to KMS4k. Older supported builds use ZeroCID.
 
 To override this automatic selection and use a specific activation method, you can apply the following switches in combination with the switches listed above.
 
 | Switches   | Meaning                                                                                                                                                          |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/Z-SCID`  | Force use StaticCID activation method. It needs Internet and does not work on Windows 7 and older versions.                                                      |
-| `/Z-ZCID`  | Force use ZeroCID activation method. Works reliably on builds below 19041, may break on builds between 19041-26100 and does not work on builds above 26100.4188. |
+| `/Z-SCID`  | Force use StaticCID activation method. It requires internet access and is used on Windows 11 24H2 (build 26100) and later. |
+| `/Z-ZCID`  | Force use ZeroCID activation method. It is not supported on Windows 11/Server builds newer than 26100.4188. |
 | `/Z-KMS4k` | Volume licenses only. Activates for 4000+ years.                                                                                                                 |
 
 ### KMS38

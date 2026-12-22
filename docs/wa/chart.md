@@ -15,6 +15,12 @@ head:
 
 > Below is a comparison of activation methods offered by Microsoft Activation Scripts.
 
+::: warning Legacy method
+
+KMS38 is no longer included in current MAS releases and does not work on Windows builds 26100.7019 and newer. Its column applies to older compatible builds only.
+
+:::
+
 <br/>
 
 ## Basics

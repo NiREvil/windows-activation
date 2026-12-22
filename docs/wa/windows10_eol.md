@@ -29,11 +29,10 @@ Microsoft announced [**Extended Security Updates (ESU)**][1] where users can buy
 
 - You can use [**TSforge option in MAS**](./index#step2) to activate [**3 Years ESU**][13] (Oct 2025 to Oct 2028).
 
-### Consumer ESU Program (1 Year)
+### Consumer ESU Program (2 Years)
 
-- Microsoft is offering free consumer ESU Program (1 Year) for Windows 10 Home, Professional, Pro Education, or Workstation editions.
-- To get this free ESU, you need to login your Microsoft account and [**sync your PC settings**][15]. 
-— [**More info**][16].
+- Microsoft offers eligible Windows 10 Home, Professional, Pro Education, and Workstation devices Consumer ESU updates through **October 12, 2027**.
+- Enrollment options include syncing PC settings with a Microsoft account. See Microsoft's current [Consumer ESU instructions][16] for eligibility and enrollment details.
 
 
 ## Windows 10 (IoT) Enterprise LTSC 2021
@@ -114,29 +113,35 @@ Many users choose not to use Windows 11 due to hardware limitations, such as a l
 
 However, a promising alternative is available.
 
-In 2024, Microsoft released Windows 11 IoT Enterprise 24H2 (GAC) / IoT Enterprise LTSC 2024 (LTSC) which has [**Relaxed Hardware Requirements**][9].
+In 2024, Microsoft released Windows 11 IoT Enterprise 24H2 (GAC) and IoT Enterprise LTSC 2024 (LTSC), which have [**Relaxed Hardware Requirements**][9].
 
 You can officially install these Windows 11 editions without meeting the usual hardware requirements, such as TPM, Secure Boot, and UEFI, while still receiving continued support in the future.
 
 ::: details Clean install Windows
 
-**Clean install Windows 11 IoT Enterprise (GAC/LTSC) 2024**
+**Clean install Windows 11 IoT Enterprise (GAC 25H2 / LTSC 2024)**
 
 The IoT edition ISO is available in English language only, but don't worry.
 
-- Download any [**Windows 11 24H2**](./windows_11_links) (For GAC) OR [**Enterprise LTSC 2024**](./windows_ltsc_links) (For LTSC) ISO in your desired language.
+- Download any [**Windows 11 25H2**](./windows_11_links) (For GAC) or [**Enterprise LTSC 2024**](./windows_ltsc_links) (For LTSC) ISO in your desired language. The ISO does not need to be the IoT version.
 - Follow [**Normal clean installation guide**](./clean_install_windows) if you are using IoT edition English language ISO.
 - Follow [**PID.txt method**](./clean_install_windows#windows-11-on-unsupported-hardware) to install IoT edition from scratch if you are using Non-IoT ISO.
 
-Alternatively, you can install any Windows 11 24H2 (For GAC) or Enterprise LTSC 2024 (For LTSC) ISO file with [**Rufus**](./clean_install_windows#create-a-bootable-usb-with-rufus) and once the installation is done, you can use the change edition option in MAS to switch the edition to IoT Enterprise and enjoy official support on unsupported hardware.
+Alternatively, you can install any Windows 11 25H2 (For GAC) or Enterprise LTSC 2024 (For LTSC) ISO with [**Rufus**](./clean_install_windows#create-a-bootable-usb-with-rufus). After installation, use the change edition option in MAS to switch to IoT Enterprise and receive official support on unsupported hardware.
 
 :::
 
-::: details Upgrade Windows 10 Home, Pro, etc editions to Windows 11 IoT Enterprise (GAC/LTSC) 2024 while keeping files and apps
+::: details Upgrade Windows 10 Home, Pro, etc editions to Windows 11 IoT Enterprise (GAC 25H2 / LTSC 2024) while keeping files and apps
 
 The IoT edition is available in English language only, but don't worry.
 
-- Download any [**Windows 11 24H2**](./windows_11_links) (For GAC) OR [**Enterprise LTSC 2024**](./windows_ltsc_links) (For LTSC) ISO in the **same Windows language and architecture**.
+::: warning LTSC upgrade limitation
+
+Upgrading Windows 11 24H2 or 25H2 to IoT Enterprise LTSC 2024 using the steps below will not work. Use the latest monthly updated LTSC 2024 ISO instead. Microsoft does not provide updated LTSC ISOs, so you must [update the ISO manually](https://massgrave.dev/update-windows-iso) first.
+
+:::
+
+- Download any [**Windows 11 25H2**](./windows_11_links) (For GAC) or [**Enterprise LTSC 2024**](./windows_ltsc_links) (For LTSC) ISO in the **same Windows language and architecture**. The ISO does not need to be the IoT version.
 
 - To check the installed Windows architecture, open Powershell as admin and enter:
 
@@ -178,15 +183,15 @@ That's all.
 
 - Many tools can let you install Windows 11 if the hardware is not supported and monthly updates would work fine. However yearly feature updates will fail to install if hardware requirements are not met.
 
-- This is why IoT (24H2/2024) editions are mentioned so that you can get official support on future feature upgrades.
+- This is why IoT (25H2/2024) editions are mentioned so that you can get official support on future feature upgrades.
 
 - LTSC editions do not have Store apps installed by default. However, if you upgrade from GAC to LTSC, all your Store apps will be retained. In contrast, if you perform a clean installation of Windows LTSC, Store apps will not be installed. For instructions on how to install them manually, please refer to this [**page**][6]
 
-- Windows 11 24H2 / 2024 requires CPUs that support SSE4.2 and POPCNT instructions.
+- Windows 11 25H2 / 2024 requires CPUs that support SSE4.2 and POPCNT instructions.
 - IoT editions are [**binary identical**][12] to Enterprise editions. The difference is in licensing. You can use it just fine on a general-purpose device.
 
 - To learn about the advantages and disadvantages of LTSC, click [here][8]
-- You can install the [officially supported][13] Windows 11 24H2 IoT editions on a system without TPM; however, some games may not allow you to play if your system lacks TPM on Windows 11. In that case, you will need to stick with Windows 10.
+- You can install the [officially supported][13] Windows 11 25H2 IoT editions on a system without TPM; however, some games may not allow you to play if your system lacks TPM on Windows 11. In that case, you will need to stick with Windows 10.
 
 :::
 

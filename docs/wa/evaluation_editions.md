@@ -88,7 +88,7 @@ _(For Windows 11 on unsupported hardware, use `IoTEnterprise`)_
 slmgr /rearm
 ```
 
-- **Other methods:** Use the TSforge option in MAS or reset WPA registry keys (see [gravesoft.dev][5]).
+- **Other methods:** Use the TSforge option in MAS or reset WPA registry keys (see the [WPA registry guide][5]).
 
 ::: info Info
 
@@ -115,7 +115,7 @@ Always use official upgrade or extension methods.
 
 [1]: https://www.microsoft.com/en-us/evalcenter
 [2]: https://massgrave.dev/windows_ltsc_links
-[3]: https://msdl.gravesoft.dev/
+[3]: https://massgrave.dev/msdl
 [4]: https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-conversion-options
-[5]: https://gravesoft.dev/fix-wpa-registry
+[5]: https://massgrave.dev/fix-wpa-registry
 [6]: https://github.com/NiREvil/windows-activation/discussions

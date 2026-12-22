@@ -43,11 +43,11 @@ In-place repair upgrade using Windows ISO file is a good way to fix system error
 
 - If you're using Windows 11 or upgrading from Windows 10, you may encounter errors due to unsupported hardware.
 
-- To resolve this, you need to install IoT Enterprise 24H2 (2024) edition which is [officially supported][2] on unsupported hardware.
+- To resolve this, you need to install IoT Enterprise 24H2 (2024) or newer, which is [officially supported][2] on unsupported hardware.
 
   - To do that, open the command prompt as admin and,
 
-  - Enter the below command if you are using normal Windows 11 24H2 ISO
+  - Enter the below command if you are using a standard Windows 11 24H2 (or newer) ISO
 
 `reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v EditionID /d IoTEnterprise /f`
 
@@ -63,6 +63,12 @@ In-place repair upgrade using Windows ISO file is a good way to fix system error
 
 -   Make sure it says "**Keep personal files and apps**" on the final screen. Then you can continue the process and wait until it is done.
 
+::: info Windows 11 LTSC 2024
+
+If Windows 11 LTSC 2024 is already up to date, an in-place repair upgrade requires the latest monthly updated ISO. Microsoft does not provide updated LTSC ISOs, so [update the ISO manually](https://massgrave.dev/update-windows-iso) before continuing.
+
+:::
+
 <br/>
 
 ::: danger Troubleshoot
@@ -73,5 +79,5 @@ In-place repair upgrade using Windows ISO file is a good way to fix system error
 
 :::
 
-[1]: https://msdl.gravesoft.dev/
+[1]: https://massgrave.dev/msdl
 [2]: https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/Hardware/System_Requirements?tabs=Windows11LTSC#optional-minimum-requirements

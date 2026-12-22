@@ -10,6 +10,12 @@ editLink: true
 
 # KMS38
 
+::: danger KMS38 no longer works on Windows builds 26100.7019 and newer
+
+The method is no longer included in the current MAS release. This manual guide is for older compatible builds only; see the [KMS38 documentation](./kms38) for details.
+
+:::
+
 This page is intended for users who do not want to use the script for any reason and would rather perform the KMS38 activation process themselves. If you'd like to use a tool for this instead, please check [here](./index#step-2-run-the-activation-script).
 
 ::: info Note
