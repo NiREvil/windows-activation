@@ -2,7 +2,7 @@ name: Deploy VitePress site to Pages
 
 on:
   push:
-    branches: [overhaul]
+    branches: [ui-overhaul]
     paths:
       - 'docs/**'
       - 'package.json'
