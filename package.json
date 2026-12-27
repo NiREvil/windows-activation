@@ -1,5 +1,6 @@
 {
-  "name": "Freedom to Dream",
+  "name": "windows-activation",
+  "private": true,
   "version": "0.0.0",
   "description": "Instant Windows and Office Activation, A profes>",
   "scripts": {

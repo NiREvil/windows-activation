@@ -12,6 +12,7 @@ const repo = 'https://github.com/NiREvil/windows-activation';
 const hostname = 'https://nirevil.github.io';
 const siteUrl = `${hostname}${base}`;
 const brandColor = '#7c5cff';
+const year = new Date().getFullYear();
 
 /* -------------------------------------------------------------------------- */
 /*  Sidebars                                                                  */
@@ -206,7 +207,6 @@ export default defineConfig({
     ['meta', { name: 'color-scheme', content: 'light dark' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Freedom to Dream' }],
-    ['meta', { property: 'og:image', content: `${siteUrl}logo.svg` }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
   ],
 
@@ -283,7 +283,7 @@ export default defineConfig({
         },
         footer: {
           message: 'Made with ❤️ using VitePress',
-          copyright: '© 2025 REvil — Sharing knowledge, one note at a time',
+          copyright: `© ${year} REvil — Sharing knowledge, one note at a time`,
         },
       },
     },
@@ -326,7 +326,7 @@ export default defineConfig({
         },
         footer: {
           message: 'ساخته شده با ❤️ و VitePress',
-          copyright: '© 2025 REvil — Sharing knowledge, one note at a time',
+          copyright: `© ${year} REvil — Sharing knowledge, one note at a time`,
         },
       },
     },
