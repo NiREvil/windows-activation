@@ -330,19 +330,9 @@ html {
 }
 
 .vp-doc h2 {
-  border-top: 0;
-  padding-top: 8px;
   margin-top: 48px;
-  position: relative;
-}
-.vp-doc h2::before {
-  content: '';
-  display: block;
-  width: 48px;
-  height: 3px;
-  margin-bottom: 18px;
-  border-radius: 3px;
-  background: var(--fx-gradient);
+  padding-top: 24px;
+  border-top: 1px solid var(--vp-c-divider);
 }
 
 .vp-doc a:not(.header-anchor):not(.VPButton):not(.lp-card) {
@@ -449,40 +439,69 @@ html {
   border-left: 0;
 }
 
-/* custom containers: accent stripe on the inline-start side */
+/* custom containers: minimal — hairline tinted border, soft fill, no side stripe */
 .vp-doc .custom-block {
-  border-radius: var(--fx-radius);
-  border: 1px solid transparent;
-  border-inline-start-width: 4px;
-  backdrop-filter: blur(4px);
+  --cb-accent: var(--vp-c-text-3);
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--cb-accent) 28%, transparent);
+  padding: 14px 18px;
 }
-.vp-doc .custom-block.info {
-  border-inline-start-color: var(--vp-c-text-3);
-}
-.vp-doc .custom-block.tip {
-  border-inline-start-color: var(--vp-c-brand-1);
-}
-.vp-doc .custom-block.warning {
-  border-inline-start-color: var(--vp-c-warning-1);
-}
-.vp-doc .custom-block.danger {
-  border-inline-start-color: var(--vp-c-danger-1);
-}
-.vp-doc .custom-block.details {
-  border-inline-start-color: var(--vp-c-brand-2);
-}
+.vp-doc .custom-block.tip { --cb-accent: var(--vp-c-brand-1); }
+.vp-doc .custom-block.note { --cb-accent: var(--vp-c-note-1); }
+.vp-doc .custom-block.important { --cb-accent: var(--vp-c-important-1); }
+.vp-doc .custom-block.warning { --cb-accent: var(--vp-c-warning-1); }
+.vp-doc .custom-block.danger { --cb-accent: var(--vp-c-danger-1); }
+.vp-doc .custom-block.caution { --cb-accent: var(--vp-c-caution-1); }
+
 .vp-doc .custom-block-title {
   font-weight: 700;
+  color: var(--cb-accent);
 }
-/* GitHub-style alerts (> [!NOTE] etc.) */
-.vp-doc .custom-block.note {
-  border-inline-start-color: var(--vp-c-note-1);
+.vp-doc .custom-block.info .custom-block-title {
+  color: var(--vp-c-text-1);
 }
-.vp-doc .custom-block.important {
-  border-inline-start-color: var(--vp-c-important-1);
+
+/* <details>: subtle chevron instead of the default triangle */
+.vp-doc details > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  user-select: none;
 }
-.vp-doc .custom-block.caution {
-  border-inline-start-color: var(--vp-c-caution-1);
+.vp-doc details > summary::-webkit-details-marker {
+  display: none;
+}
+.vp-doc details > summary::before {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-inline-end: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  opacity: 0.55;
+  transition: transform 0.25s;
+}
+[dir='rtl'] .vp-doc details > summary::before {
+  transform: rotate(45deg);
+}
+.vp-doc details[open] > summary::before {
+  transform: rotate(45deg) !important;
+}
+.vp-doc details[open] > summary {
+  margin-bottom: 10px;
+}
+
+/* a container nested inside another one stays flat */
+.vp-doc .custom-block .custom-block {
+  background: color-mix(in srgb, var(--vp-c-bg) 50%, transparent);
+  border-color: var(--vp-c-divider);
+  margin: 12px 0 0;
 }
 
 /* keyboard keys */
