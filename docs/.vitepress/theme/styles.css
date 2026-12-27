@@ -132,6 +132,15 @@ html {
 .back-to-top:hover {
   transform: translateY(-3px) scale(1.05);
 }
+@media (max-width: 767px) {
+  .back-to-top {
+    width: 40px;
+    height: 40px;
+    inset-inline-end: 16px;
+    bottom: 16px;
+    opacity: 0.9;
+  }
+}
 
 .fade-up-enter-active,
 .fade-up-leave-active {
@@ -481,17 +490,18 @@ html {
   flex: none;
   width: 7px;
   height: 7px;
-  border-inline-end: 2px solid currentColor;
+  border-right: 2px solid currentColor;
   border-bottom: 2px solid currentColor;
-  transform: rotate(-45deg);
   opacity: 0.55;
-  transition: transform 0.25s;
+  transform: rotate(-45deg); /* points right */
+  transition: transform 0.25s ease;
 }
 [dir='rtl'] .vp-doc details > summary::before {
-  transform: rotate(45deg);
+  transform: rotate(135deg); /* points left */
 }
-.vp-doc details[open] > summary::before {
-  transform: rotate(45deg) !important;
+.vp-doc details[open] > summary::before,
+[dir='rtl'] .vp-doc details[open] > summary::before {
+  transform: rotate(45deg); /* points down */
 }
 .vp-doc details[open] > summary {
   margin-bottom: 10px;
