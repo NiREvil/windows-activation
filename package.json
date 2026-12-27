@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
-    "preview": "vitepress preview docs"
+    "preview": "vitepress preview docs",
+    "clean": "rm -rf docs/.vitepress/dist docs/.vitepress/cache"
   },
   "keywords": [
     "windows",
@@ -22,15 +23,16 @@
   "devDependencies": {
     "markdown-it-attrs": "^4.1.6",
     "markdown-it-footnote": "^4.0.0",
-    "markdown-it-mathjax3": "^4.3.2",
     "vitepress": "^1.6.3",
     "vitepress-plugin-image-viewer": "^1.1.6",
-    "vitepress-plugin-mermaid": "^2.0.16",
     "vitepress-plugin-tabs": "^0.7.1",
     "vue": "^3.4.27"
   },
   "dependencies": {
     "video.js": "^8.23.3",
     "viewerjs": "^1.11.6"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

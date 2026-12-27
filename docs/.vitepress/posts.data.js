@@ -1,60 +1,57 @@
-import { createContentLoader } from 'vitepress'
+import { createContentLoader } from 'vitepress';
 
-const base = '/windows-activation/';
-const EXCERPT_MAX_LENGTH = 150;
-const MAX_POSTS_PER_LANG = 5;
-const MAX_TOTAL_POSTS = 10;
+const EXCERPT_MAX_LENGTH = 160;
+const MAX_POSTS_PER_LANG = 6;
 
 function stripHtmlAndTruncate(html, maxLength) {
   if (!html) return '';
-  let text = html
-    .replace(/<\/?[^>]+(>|$)/g, "")
-    .replace(/&ZeroWidthSpace;|&nbsp;/gi, ' ')
+  const text = html
+    .replace(/<\/?[^>]+(>|$)/g, '')
+    .replace(/&ZeroWidthSpace;|&nbsp;|&#8203;/gi, ' ')
     .replace(/\s\s+/g, ' ')
     .trim();
-  return text.length > maxLength ? text.substring(0, maxLength) + '...' : text;
+  return text.length > maxLength ? `${text.slice(0, maxLength).trimEnd()}…` : text;
 }
 
-function formatDate(raw, lang = 'en') {
-  const date = raw ? new Date(raw) : new Date();
-  if (isNaN(date.getTime())) return { time: 0, string: 'N/A' };
-
-  const locale = lang === 'fa' ? 'fa-IR' : 'en-US';
-  const options = {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric'
-  };
-
-  return {
-    time: +date,
-    string: date.toLocaleDateString(locale, options)
-  };
+function estimateReadingMinutes(src = '') {
+  const words = src.replace(/```[\s\S]*?```/g, '').split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
 }
 
-export default createContentLoader(['fa/wa/*.md', 'wa/*.md'], {
+/**
+ * Collects the newest pages per language for the home pages.
+ * URLs are returned WITHOUT the site base — components add it with `withBase`.
+ */
+export default createContentLoader(['wa/*.md', 'fa/wa/*.md'], {
   excerpt: true,
+  includeSrc: true,
   transform(raw) {
-    const sortedPosts = raw
+    const posts = raw
       .filter(({ frontmatter }) => frontmatter?.title)
-      .map(({ url, frontmatter, excerpt }) => {
-        const lang = url.includes('/fa/wa/') ? 'fa' : 'en';
-
+      .map(({ url, frontmatter, excerpt, src }) => {
+        const lang = url.startsWith('/fa/') ? 'fa' : 'en';
+        const time = frontmatter.date ? +new Date(frontmatter.date) : 0;
+        const date = new Date(time || Date.now());
         return {
           title: frontmatter.title,
-          url: `${base}${url.startsWith('/wa') ? url.substring(1) : url}`,
+          url,
+          lang,
+          time: Number.isNaN(time) ? 0 : time,
           excerpt: stripHtmlAndTruncate(frontmatter.description || excerpt, EXCERPT_MAX_LENGTH),
-          date: formatDate(frontmatter.date, lang),
-          lang
+          minutes: estimateReadingMinutes(src),
+          dateString: date.toLocaleDateString(lang === 'fa' ? 'fa-IR' : 'en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+          }),
+          isoDate: date.toISOString().slice(0, 10),
         };
       })
-      .sort((a, b) => b.date.time - a.date.time);
+      .sort((a, b) => b.time - a.time);
 
-    const faPosts = sortedPosts.filter(post => post.lang === 'fa').slice(0, MAX_POSTS_PER_LANG);
-    const enPosts = sortedPosts.filter(post => post.lang === 'en').slice(0, MAX_POSTS_PER_LANG);
-
-    return [...faPosts, ...enPosts]
-      .sort((a, b) => b.date.time - a.date.time)
-      .slice(0, MAX_TOTAL_POSTS);
-  }
+    return {
+      en: posts.filter(p => p.lang === 'en').slice(0, MAX_POSTS_PER_LANG),
+      fa: posts.filter(p => p.lang === 'fa').slice(0, MAX_POSTS_PER_LANG),
+    };
+  },
 });
