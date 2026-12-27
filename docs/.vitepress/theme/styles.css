@@ -1,43 +1,619 @@
-:root:where(:lang(fa)) {
-  --vp-font-family-base:
-    'Vazirmatn', 'Inter', ui-sans-serif, system-ui, sans-serif,
-    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+/* ==========================================================================
+   Global polish
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
 }
 
-:root {
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: -webkit-linear-gradient(
-    120deg,
-    #bd34fe 30%,
-    #41d1ff
-  );
-  --vp-home-hero-image-background-image: linear-gradient(
-    -45deg,
-    #bd34fe 50%,
-    #47caff 50%
-  );
-  --vp-home-hero-image-filter: blur(44px);
+::selection {
+  background: rgba(124, 92, 255, 0.28);
 }
 
-@media (min-width: 640px) {
-  :root {
-    --vp-home-hero-image-filter: blur(56px);
-  }
+:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+  border-radius: 6px;
 }
+
+/* thin, themed scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--vp-c-brand-1) 35%, transparent) transparent;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--vp-c-brand-1) 30%, transparent);
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--vp-c-brand-1) 55%, transparent);
+}
+
+/* ==========================================================================
+   Navbar — frosted glass
+   ========================================================================== */
 
 @media (min-width: 960px) {
-  :root {
-    --vp-home-hero-image-filter: blur(68px);
+  .VPNavBar:not(.home.top) .content-body,
+  .VPNavBar.has-sidebar .content-body {
+    background: color-mix(in srgb, var(--vp-c-bg) 72%, transparent) !important;
+    backdrop-filter: saturate(180%) blur(14px);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
   }
+  .VPNavBar.has-sidebar .title {
+    background: transparent !important;
+  }
+}
+
+.VPNavBar .divider-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--vp-c-divider) 20%,
+    var(--vp-c-divider) 80%,
+    transparent
+  ) !important;
+}
+
+.VPNavBarMenuLink {
+  position: relative;
+}
+.VPNavBarMenuLink::after {
+  content: '';
+  position: absolute;
+  inset-inline: 12px;
+  bottom: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--fx-gradient);
+  transform: scaleX(0);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.VPNavBarMenuLink:hover::after,
+.VPNavBarMenuLink.active::after {
+  transform: scaleX(1);
+}
+
+/* the logo artwork is dark — flip it for dark mode while keeping its blue accent */
+.dark .VPNavBarTitle .logo {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Search button as a pill */
+.DocSearch-Button,
+.VPNavBarSearchButton {
+  border-radius: 999px !important;
+}
+
+/* ==========================================================================
+   Reading progress + back to top (rendered from Layout.vue)
+   ========================================================================== */
+
+.reading-progress {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  height: 3px;
+  z-index: calc(var(--vp-z-index-nav) + 1);
+  background: var(--fx-gradient);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.1s linear;
+  pointer-events: none;
+}
+[dir='rtl'] .reading-progress {
+  transform-origin: right center;
+}
+
+.back-to-top {
+  position: fixed;
+  inset-inline-end: 24px;
+  bottom: 24px;
+  z-index: var(--vp-z-index-backdrop);
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--fx-gradient);
+  box-shadow: var(--fx-glow);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.back-to-top:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+
+.fade-up-enter-active,
+.fade-up-leave-active {
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
+}
+.fade-up-enter-from,
+.fade-up-leave-to {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+/* ==========================================================================
+   Home — hero
+   ========================================================================== */
+
+.VPHome {
+  position: relative;
+  overflow-x: clip;
+}
+
+.hero-aurora {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 720px;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, #000 55%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
+
+.hero-aurora .blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.45;
+  will-change: transform;
+}
+.dark .hero-aurora .blob {
+  opacity: 0.35;
+}
+.hero-aurora .blob-1 {
+  width: 460px;
+  height: 460px;
+  top: -120px;
+  inset-inline-start: -80px;
+  background: #bd34fe;
+  animation: aurora-a 18s ease-in-out infinite alternate;
+}
+.hero-aurora .blob-2 {
+  width: 520px;
+  height: 520px;
+  top: 40px;
+  inset-inline-end: -140px;
+  background: #22d3ee;
+  animation: aurora-b 22s ease-in-out infinite alternate;
+}
+.hero-aurora .blob-3 {
+  width: 380px;
+  height: 380px;
+  top: 220px;
+  left: 35%;
+  background: #7c5cff;
+  animation: aurora-c 26s ease-in-out infinite alternate;
+}
+.hero-aurora .grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--vp-c-divider) 1px, transparent 1px),
+    linear-gradient(90deg, var(--vp-c-divider) 1px, transparent 1px);
+  background-size: 44px 44px;
+  opacity: 0.35;
+  mask-image: radial-gradient(ellipse at 50% 20%, #000 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 20%, #000 10%, transparent 70%);
+}
+
+@keyframes aurora-a {
+  to {
+    transform: translate(120px, 80px) scale(1.15);
+  }
+}
+@keyframes aurora-b {
+  to {
+    transform: translate(-140px, 60px) scale(0.9);
+  }
+}
+@keyframes aurora-c {
+  to {
+    transform: translate(-60px, -70px) scale(1.2);
+  }
+}
+
+.VPHero .name {
+  background-size: 200% auto !important;
+  animation: gradient-shift 8s ease-in-out infinite alternate;
+  letter-spacing: -0.03em;
+}
+:lang(fa) .VPHero .name,
+:lang(fa) .VPHero .text {
+  letter-spacing: 0;
+  line-height: 1.5 !important;
+}
+@keyframes gradient-shift {
+  to {
+    background-position: 100% center;
+  }
+}
+
+.VPHero .tagline {
+  max-width: 640px !important;
 }
 
 .VPHero .VPImage {
-  filter: drop-shadow(-2px 4px 6px rgba(0, 0, 0, 0.2));
+  filter: drop-shadow(-2px 4px 10px rgba(0, 0, 0, 0.25));
   padding: 18px;
 }
 
-/* used in reference/default-theme-search */
-img[src='/search.png'] {
+.VPHero .VPButton {
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background-color 0.2s !important;
+}
+.VPHero .VPButton.brand {
+  background: var(--fx-gradient) !important;
+  background-size: 160% auto !important;
+  box-shadow: var(--fx-glow);
+}
+.VPHero .VPButton.brand:hover {
+  background-position: 100% center !important;
+  transform: translateY(-2px);
+}
+.VPHero .VPButton.alt {
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--vp-c-divider) !important;
+}
+.VPHero .VPButton.alt:hover {
+  transform: translateY(-2px);
+  border-color: var(--vp-c-brand-1) !important;
+}
+
+/* ==========================================================================
+   Home — feature cards
+   ========================================================================== */
+
+.VPFeatures .VPFeature {
+  position: relative;
+  border-radius: 18px !important;
+  background: var(--fx-card-bg) !important;
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--vp-c-divider) !important;
+  overflow: hidden;
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.35s,
+    border-color 0.35s !important;
+}
+.VPFeatures .VPFeature::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: radial-gradient(
+    400px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(124, 92, 255, 0.14),
+    transparent 45%
+  );
+  opacity: 0;
+  transition: opacity 0.35s;
+  pointer-events: none;
+}
+.VPFeatures .item:hover .VPFeature {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--vp-c-brand-1) 50%, transparent) !important;
+  box-shadow: var(--fx-glow);
+}
+.VPFeatures .item:hover .VPFeature::after {
+  opacity: 1;
+}
+.VPFeature .title {
+  font-weight: 700 !important;
+}
+
+/* ==========================================================================
+   Docs content
+   ========================================================================== */
+
+.vp-doc h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+:lang(fa) .vp-doc h1 {
+  letter-spacing: 0;
+}
+
+.vp-doc h2 {
+  border-top: 0;
+  padding-top: 8px;
+  margin-top: 48px;
+  position: relative;
+}
+.vp-doc h2::before {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-bottom: 18px;
+  border-radius: 3px;
+  background: var(--fx-gradient);
+}
+
+.vp-doc a:not(.header-anchor):not(.VPButton):not(.lp-card) {
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition:
+    background-size 0.3s,
+    color 0.2s;
+}
+[dir='rtl'] .vp-doc a:not(.header-anchor):not(.VPButton):not(.lp-card) {
+  background-position: 100% 100%;
+}
+.vp-doc a:not(.header-anchor):not(.VPButton):not(.lp-card):hover {
+  background-size: 100% 1px;
+}
+
+/* images */
+.vp-doc img {
+  border-radius: var(--fx-radius);
+  box-shadow: var(--vp-shadow-2);
+  cursor: zoom-in;
+}
+
+/* tables */
+.vp-doc table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: var(--fx-radius);
+}
+.vp-doc thead tr {
+  background: var(--fx-gradient-soft) !important;
+}
+.vp-doc tr {
+  border-top: 0;
+  transition: background-color 0.2s;
+}
+.vp-doc th {
+  background: transparent;
+  font-weight: 700;
+}
+.vp-doc tr:nth-child(2n) {
+  background: transparent;
+}
+.vp-doc th,
+.vp-doc td {
+  border: 0;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.vp-doc tr:last-child td {
+  border-bottom: 0;
+}
+.vp-doc tbody tr:hover {
+  background: var(--vp-c-brand-soft);
+}
+
+/* inline code */
+.vp-doc :not(pre) > code {
+  border-radius: 6px;
+  padding: 2px 6px;
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 18%, transparent);
+}
+
+/* code blocks */
+.vp-doc div[class*='language-'] {
+  border-radius: var(--fx-radius) !important;
+  border: 1px solid var(--vp-c-divider);
+  box-shadow: var(--vp-shadow-1);
+}
+@media (max-width: 639px) {
+  .vp-doc div[class*='language-'] {
+    border-radius: 0 !important;
+    border-inline: 0;
+  }
+}
+
+/* code always reads left-to-right, even on Persian pages */
+[dir='rtl'] .vp-doc div[class*='language-'],
+[dir='rtl'] .vp-doc pre,
+[dir='rtl'] .vp-doc :not(pre) > code {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+[dir='rtl'] .vp-doc div[class*='language-'] > button.copy {
+  right: 12px;
+  left: auto;
+}
+[dir='rtl'] .vp-doc div[class*='language-'] > span.lang {
+  right: 8px;
+  left: auto;
+}
+[dir='rtl'] .vp-doc .line-numbers-wrapper {
+  left: 0;
+  right: auto;
+  border-right: 1px solid var(--vp-code-block-divider-color);
+  border-left: 0;
+}
+
+/* custom containers: accent stripe on the inline-start side */
+.vp-doc .custom-block {
+  border-radius: var(--fx-radius);
+  border: 1px solid transparent;
+  border-inline-start-width: 4px;
+  backdrop-filter: blur(4px);
+}
+.vp-doc .custom-block.info {
+  border-inline-start-color: var(--vp-c-text-3);
+}
+.vp-doc .custom-block.tip {
+  border-inline-start-color: var(--vp-c-brand-1);
+}
+.vp-doc .custom-block.warning {
+  border-inline-start-color: var(--vp-c-warning-1);
+}
+.vp-doc .custom-block.danger {
+  border-inline-start-color: var(--vp-c-danger-1);
+}
+.vp-doc .custom-block.details {
+  border-inline-start-color: var(--vp-c-brand-2);
+}
+.vp-doc .custom-block-title {
+  font-weight: 700;
+}
+/* GitHub-style alerts (> [!NOTE] etc.) */
+.vp-doc .custom-block.note {
+  border-inline-start-color: var(--vp-c-note-1);
+}
+.vp-doc .custom-block.important {
+  border-inline-start-color: var(--vp-c-important-1);
+}
+.vp-doc .custom-block.caution {
+  border-inline-start-color: var(--vp-c-caution-1);
+}
+
+/* keyboard keys */
+.vp-doc kbd {
+  display: inline-block;
+  padding: 1px 7px;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.82em;
+  border-radius: 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-bottom-width: 2px;
+  background: var(--vp-c-bg-soft);
+}
+
+/* tabs plugin */
+.plugin-tabs {
+  border-radius: var(--fx-radius) !important;
+  border: 1px solid var(--vp-c-divider);
+  overflow: hidden;
+}
+
+/* footnotes */
+.vp-doc .footnotes {
+  font-size: 0.88em;
+  color: var(--vp-c-text-2);
+}
+
+/* videos */
+.vp-doc .video-js {
   width: 100%;
-  aspect-ratio: 1 / 1;
+  max-width: 960px;
+  border-radius: var(--fx-radius);
+  overflow: hidden;
+  box-shadow: var(--vp-shadow-3);
+  margin: 1.5rem 0;
+}
+.video-js .vjs-big-play-button {
+  border: 0 !important;
+  border-radius: 50% !important;
+  width: 2.2em !important;
+  height: 2.2em !important;
+  line-height: 2.2em !important;
+  margin-left: -1.1em !important;
+  margin-top: -1.1em !important;
+  background: var(--fx-gradient) !important;
+  box-shadow: var(--fx-glow);
+}
+.video-js .vjs-play-progress,
+.video-js .vjs-volume-level {
+  background: var(--fx-gradient) !important;
+}
+
+/* ==========================================================================
+   Sidebar & outline
+   ========================================================================== */
+
+.VPSidebarItem.level-0 > .item > .text {
+  font-weight: 700;
+}
+.VPSidebarItem .link {
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+.VPSidebarItem.is-link .link:hover {
+  background: var(--vp-c-default-soft);
+}
+.VPSidebarItem.is-active > .item .link {
+  background: var(--vp-c-brand-soft);
+  padding-inline: 8px;
+  margin-inline: -8px;
+}
+.VPSidebarItem.is-active > .item > .indicator {
+  background: var(--fx-gradient) !important;
+  width: 3px;
+  border-radius: 3px;
+}
+.VPDocAsideOutline .outline-marker {
+  background: var(--fx-gradient) !important;
+  width: 3px !important;
+  border-radius: 3px;
+}
+
+/* ==========================================================================
+   Prev / next & footer
+   ========================================================================== */
+
+.VPDocFooter .pager-link {
+  border-radius: var(--fx-radius) !important;
+  transition:
+    transform 0.25s,
+    border-color 0.25s,
+    box-shadow 0.25s !important;
+}
+.VPDocFooter .pager-link:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--fx-glow);
+}
+
+.VPFooter {
+  border-top: 0 !important;
+  background:
+    linear-gradient(var(--vp-c-bg), var(--vp-c-bg)) padding-box,
+    linear-gradient(90deg, transparent, var(--vp-c-divider), transparent) top / 100% 1px no-repeat;
+}
+
+/* ==========================================================================
+   Local search modal
+   ========================================================================== */
+
+.VPLocalSearchBox .shell {
+  border-radius: 18px !important;
+  border: 1px solid var(--vp-c-divider);
+  box-shadow: var(--vp-shadow-5), var(--fx-glow) !important;
+}
+.VPLocalSearchBox .backdrop {
+  backdrop-filter: blur(6px);
+}
+
+/* ==========================================================================
+   Accessibility: respect reduced motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
