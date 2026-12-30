@@ -5,6 +5,9 @@ title: 'Fix PowerShell'
 description: 'Scripts may show an error related to Powershell not working.'
 date: 2024-04-12
 editelink: true
+sidebarTitle: 'Fix Powershell'
+sidebarGroup: technical
+sidebarOrder: 9
 ---
 
 # Fix PowerShell

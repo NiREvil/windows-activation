@@ -5,6 +5,9 @@ title: "پوشه OEM"
 description: ""
 date: 2025-01-06
 editLink: true
+sidebarTitle: 'پوشه‌های $OEM$'
+sidebarGroup: methods
+sidebarOrder: 8
 ---
 
 # پوشه‌های $OEM$

@@ -7,6 +7,9 @@ title: 'دانلود ویندوز – آفیس'
 description: 'تمام لینک‌های دانلود موجود در وب‌سایت ما فقط به فایل‌های اصلی منتهی می‌شوند'
 date: 2025-08-05
 editLink: true
+sidebarTitle: 'دانلود ویندوز – آفیس'
+sidebarGroup: guides
+sidebarOrder: 4
 ---
 
 # دانلود ویندوز / آفیس

@@ -1,5 +1,4 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
@@ -15,11 +14,11 @@ hero:
       link: https://github.com/NiREvil/windows-activation
 
 features:
-  - title: '🔐 فعال‌سازی دائمی با  HWID'
+  - title: 'فعال‌سازی دائمی با HWID'
     details: 'یک لایسنس دیجیتال دائمی برای ویندوز ۱۰ و ۱۱ دریافت کنید. این لایسنس به سخت‌افزار شما گره خورده و حتی پس از نصب مجدد ویندوز باقی می‌ماند.'
-  - title: '⚙️ تمدید خودکار با KMS و Online KMS'
+  - title: 'تمدید خودکار با KMS و Online KMS'
     details: 'ویندوز و آفیس را برای ۱۸۰ روز فعال کنید و با یک تَسک خودکار، تمدید آن را برای همیشه تضمین کنید.'
-  - title: '📦 فعال‌سازی آفلاین با Ohook و TSforge'
+  - title: 'فعال‌سازی آفلاین با Ohook و TSforge'
     details: 'یک روش فعال‌سازی دائمی و کاملاً آفلاین برای تمامی نسخه‌های مایکروسافت آفیس روی ویندوز 7 تا 11'
 ---
 

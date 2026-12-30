@@ -7,6 +7,9 @@ title: 'سوالات متداول'
 description: 'پاسخ به سوالات پرتکرار کاربران'
 date: 2025-07-04
 editLink: true
+sidebarTitle: 'سوالات متداول'
+sidebarGroup: support
+sidebarOrder: 2
 ---
 
 # سوالات متداول (FAQ)

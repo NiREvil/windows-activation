@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: رجیستری سیستم خراب, sppsvc, wpa
+sidebarTitle: 'رفع مشکل رجیستری WPA'
+sidebarGroup: technical
+sidebarOrder: 11
 ---
 
 ## تعمیر رجیستری wpa سیستم خراب

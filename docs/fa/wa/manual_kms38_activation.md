@@ -5,6 +5,9 @@ title: 'فعال‌سازی دستی KMS38'
 description: 'این صفحه برای کاربرانی در نظر گرفته شده است که به هر دلیلی نمی‌خواهند از اسکریپت استفاده کنند و ترجیح می‌دهند فرآیند فعال‌سازی KMS38 را خودشان انجام دهند.'
 date: 2023-03-07
 editLink: true
+sidebarTitle: 'نصب دستی KMS38'
+sidebarGroup: manual
+sidebarOrder: 3
 ---
 
 

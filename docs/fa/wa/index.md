@@ -20,6 +20,9 @@ head:
   - - meta
     - property: og:description
       content: فعال‌سازی قانونی ویندوز و آفیس با ابزارهای مطمئن و متن‌باز, مناسب برای ویندوز ۱۰, ویندوز ۱۱, و نسخه‌های مختلف آفیس
+sidebarTitle: 'فعال‌سازی با روش HWID'
+sidebarGroup: guides
+sidebarOrder: 1
 ---
 
 # راهنمای جامع فعال‌سازی ویندوز و آفیس با روش‌های رسمی

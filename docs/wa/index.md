@@ -20,6 +20,9 @@ head:
   - - meta
     - property: og:description
       content: A full open-source guide to activating Windows 10/11 and Microsoft Office using reliable tools like HWID, KMS, and TSforge.
+sidebarTitle: 'HWID Activation'
+sidebarGroup: guides
+sidebarOrder: 1
 ---
 
 # Welcome to the ultimate guide for activating Windows and Office

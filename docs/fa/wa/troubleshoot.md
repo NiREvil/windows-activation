@@ -9,6 +9,9 @@ head:
   - - meta
     - name: description
       content: رفع مشکل، سوالات، ابهام، گفتگوی آزاد، ایراد
+sidebarTitle: 'گزارش مشکلات'
+sidebarGroup: support
+sidebarOrder: 1
 ---
 
 ## رفع مشکلات

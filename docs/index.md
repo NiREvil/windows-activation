@@ -1,5 +1,4 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
@@ -11,15 +10,15 @@ hero:
       text: Get Started
       link: ./wa/
     - theme: alt
-      text: View on Github
+      text: View on GitHub
       link: https://github.com/NiREvil/windows-activation
 
 features:
-  - title: "🔐 HWID Activation"
+  - title: "HWID Activation"
     details: "Get a permanent digital license for Windows 10 & 11. Tied to your hardware, it survives reinstalls."
-  - title: "⚙️ KMS & Online KMS"
+  - title: "KMS & Online KMS"
     details: "Activate Windows and Office for 180 days, with an auto-renewal task for lifetime activation."
-  - title: "📦 Ohook & TSforge"
+  - title: "Ohook & TSforge"
     details: "Permanent, offline activation methods for various editions of Microsoft Office for windows 7 / 11"
 ---
 

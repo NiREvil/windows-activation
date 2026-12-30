@@ -18,6 +18,9 @@ head:
   - - meta
     - property: og:description
       content: A full open-source guide to activating Windows 10/11 using reliable tools like HWID
+sidebarTitle: 'HWID Method Details'
+sidebarGroup: methods
+sidebarOrder: 1
 ---
 
 # HWID Activation

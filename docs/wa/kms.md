@@ -18,6 +18,9 @@ head:
   - - meta
     - property: og:description
       content: A complete guide to activating Windows using the secure, renewable KMS method.
+sidebarTitle: 'KMS Activation'
+sidebarGroup: guides
+sidebarOrder: 2
 ---
 
 # KMS Activation guide

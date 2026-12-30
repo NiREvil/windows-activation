@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: broken system registry, sppsvc, wpa
+sidebarTitle: 'Fix WPA Registry'
+sidebarGroup: technical
+sidebarOrder: 11
 ---
 
 ## Fix corrupt system wpa registry 

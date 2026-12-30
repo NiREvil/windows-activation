@@ -5,6 +5,9 @@ title: 'Office C2R Custom Install'
 description: 'office custom installation method'
 date: 2025-05-08
 editLink: true
+sidebarTitle: 'Office c2r Custom Install'
+sidebarGroup: technical
+sidebarOrder: 13
 ---
 
 # Office C2R Custom Install

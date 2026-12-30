@@ -5,6 +5,9 @@ title: 'نسخه‌های ارزیابی ویندوز'
 description: 'راهنمای جامع نسخه‌های ارزیابی ویندوز برای متخصصان IT و ترجمه فارسی'
 date: 2023-02-5
 editLink: true
+sidebarTitle: 'نسخه‌های ارزیابی'
+sidebarGroup: technical
+sidebarOrder: 8
 ---
 
 # نسخه‌های ارزیابی ویندوز

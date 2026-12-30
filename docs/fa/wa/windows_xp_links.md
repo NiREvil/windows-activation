@@ -7,6 +7,7 @@ title: 'دانلود ویندور XP'
 description: 'تمام لینک‌های دانلود فقط به فایل‌های اصلی منتهی می‌شوند'
 date: 2023-04-19
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود ویندور XP

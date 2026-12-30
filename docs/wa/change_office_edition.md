@@ -5,6 +5,9 @@ title: 'Change Office Edition'
 description: 'This option is available in the main menu of MAS. You can use this script with Office C2R (Ver 16.0.9029.2167 and later) to change, add, and remove editions or change the current Office update channel'
 date: 2024-01-05
 editLink: true
+sidebarTitle: 'Change Office Edition'
+sidebarGroup: methods
+sidebarOrder: 7
 ---
 
 # Change Office Edition

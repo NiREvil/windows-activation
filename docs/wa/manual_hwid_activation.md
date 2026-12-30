@@ -5,6 +5,9 @@ title: 'Manual HWID Activation'
 description: 'A step-by-step guide for manually activating Windows 10/11 via HWID, for users who prefer not to use automated scripts.'
 date: 2024-02-11
 editLink: true
+sidebarTitle: 'Manual HWID activation'
+sidebarGroup: manual
+sidebarOrder: 1
 ---
 
 # Manual HWID Activation for Windows 10/11

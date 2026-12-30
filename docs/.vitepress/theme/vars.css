@@ -1,89 +1,87 @@
-/**
- * Design tokens
- * Only the values that differ from VitePress defaults live here.
- * -------------------------------------------------------------------------- */
+/* Tokens. Only what differs from the VitePress defaults. */
 
 :root {
-  /* Brand: electric violet → aqua */
-  --fx-violet: #8b5cf6;
-  --fx-magenta: #bd34fe;
-  --fx-aqua: #22d3ee;
-  --fx-gradient: linear-gradient(120deg, #bd34fe 0%, #7c5cff 45%, #22d3ee 100%);
-  --fx-gradient-soft: linear-gradient(
-    120deg,
-    rgba(189, 52, 254, 0.14),
-    rgba(34, 211, 238, 0.14)
-  );
-  --fx-glow: 0 18px 48px -12px rgba(124, 92, 255, 0.35);
-  --fx-card-bg: color-mix(in srgb, var(--vp-c-bg-soft) 70%, transparent);
-  --fx-radius: 14px;
+  --wa-radius: 10px;
+  --wa-radius-lg: 14px;
+  --wa-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 
-  --vp-c-brand-1: #6d4aff;
-  --vp-c-brand-2: #7c5cff;
-  --vp-c-brand-3: #6d4aff;
-  --vp-c-brand-soft: rgba(124, 92, 255, 0.14);
+  /* one accent, warm neutrals */
+  --vp-c-brand-1: #0b6e61;
+  --vp-c-brand-2: #0f7b6c;
+  --vp-c-brand-3: #0f7b6c;
+  --vp-c-brand-soft: rgba(15, 123, 108, 0.1);
 
-  --vp-c-bg-alt: #f7f7fb;
-  --vp-c-bg-soft: #f4f3fa;
-  --vp-c-divider: #e7e5f0;
+  --vp-c-bg: #fcfbf9;
+  --vp-c-bg-alt: #f6f4f0;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f3f1ec;
 
-  /* Typography */
-  --vp-font-family-base: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
-    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
-  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'Menlo', 'Consolas',
+  --vp-c-divider: #e8e4dc;
+  --vp-c-border: #d6d1c7;
+  --vp-c-gutter: #e8e4dc;
+
+  --vp-c-text-1: #22201d;
+  --vp-c-text-2: #5c5852;
+  --vp-c-text-3: #8d887f;
+
+  --vp-c-default-soft: rgba(120, 110, 95, 0.1);
+
+  /* native system fonts: no webfont download for latin text */
+  --vp-font-family-base: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  --vp-font-family-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas,
     'Liberation Mono', monospace;
 
-  /* Home hero */
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: var(--fx-gradient);
-  --vp-home-hero-image-background-image: linear-gradient(-45deg, #bd34fe 50%, #47caff 50%);
-  --vp-home-hero-image-filter: blur(56px);
+  --vp-home-hero-name-color: var(--vp-c-text-1);
+  --vp-home-hero-name-background: none;
+  --vp-home-hero-image-background-image: none;
+  --vp-home-hero-image-filter: none;
 
-  /* Buttons */
-  --vp-button-brand-bg: var(--vp-c-brand-3);
-  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
-  --vp-button-brand-active-bg: var(--vp-c-brand-1);
+  --vp-code-block-bg: #f4f2ed;
+  --vp-code-bg: rgba(120, 110, 95, 0.1);
+  --vp-code-color: #8a3b12;
 
-  /* Code */
-  --vp-code-copy-copied-text-content: 'Copied';
-  --vp-code-block-bg: #f6f5fb;
+  --vp-local-search-highlight-bg: var(--vp-c-brand-soft);
+  --vp-local-search-highlight-text: var(--vp-c-brand-1);
 
-  /* Search highlight */
-  --vp-local-search-highlight-bg: var(--vp-c-brand-1);
-  --vp-local-search-highlight-text: #fff;
+  --vp-sidebar-bg-color: var(--vp-c-bg);
 
-  /* Sidebar */
-  --vp-sidebar-bg-color: var(--vp-c-bg-alt);
+  --vp-button-alt-bg: var(--vp-c-bg-soft);
+  --vp-button-alt-border: var(--vp-c-divider);
+  --vp-button-alt-hover-bg: var(--vp-c-bg-soft);
+  --vp-button-alt-hover-border: var(--vp-c-border);
+  --vp-button-alt-active-bg: var(--vp-c-bg-soft);
+  --vp-nav-bg-color: var(--vp-c-bg);
 }
 
 .dark {
-  --vp-c-brand-1: #a99bff;
-  --vp-c-brand-2: #8b7bff;
-  --vp-c-brand-3: #6d4aff;
-  --vp-c-brand-soft: rgba(139, 123, 255, 0.16);
+  --vp-c-brand-1: #63d2bb;
+  --vp-c-brand-2: #45bfa6;
+  --vp-c-brand-3: #1f8a76;
+  --vp-c-brand-soft: rgba(99, 210, 187, 0.12);
 
-  --vp-c-bg: #0e0e14;
-  --vp-c-bg-alt: #0a0a10;
-  --vp-c-bg-elv: #16161f;
-  --vp-c-bg-soft: #15151e;
-  --vp-c-divider: #23232f;
-  --vp-c-gutter: #000;
+  --vp-c-bg: #141413;
+  --vp-c-bg-alt: #111110;
+  --vp-c-bg-elv: #1c1b1a;
+  --vp-c-bg-soft: #1b1a18;
 
-  --vp-code-block-bg: #12121a;
+  --vp-c-divider: #2a2826;
+  --vp-c-border: #3a3734;
+  --vp-c-gutter: #0b0b0a;
 
-  --fx-glow: 0 20px 60px -14px rgba(139, 123, 255, 0.45);
-  --fx-card-bg: color-mix(in srgb, var(--vp-c-bg-soft) 75%, transparent);
+  --vp-c-text-1: #ecebe7;
+  --vp-c-text-2: #a9a59d;
+  --vp-c-text-3: #6f6b64;
+
+  --vp-c-default-soft: rgba(200, 190, 175, 0.08);
+
+  --vp-code-block-bg: #191817;
+  --vp-code-bg: rgba(200, 190, 175, 0.08);
+  --vp-code-color: #f0a57a;
 }
 
-@media (min-width: 960px) {
-  :root {
-    --vp-home-hero-image-filter: blur(72px);
-  }
-}
-
-/* Persian locale */
 :root:where(:lang(fa)) {
-  --vp-font-family-base: 'Vazirmatn', 'Inter', ui-sans-serif, system-ui, sans-serif,
-    'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
+  --vp-font-family-base: 'Vazirmatn', ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
   --vp-code-copy-copied-text-content: 'کپی شد';
 }

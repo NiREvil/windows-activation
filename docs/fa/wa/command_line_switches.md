@@ -5,6 +5,9 @@ title: 'سوئیچ‌های خط فرمان'
 description: 'می‌توانید از سوئیچ‌ها در MAS AIO، نسخه فایل‌های جداگانه و در یک خطی پاورشل برای اجرا در حالت بدون نظارت استفاده کنید.'
 date: 2023-02-06
 editLink: true
+sidebarTitle: 'سوئیچ‌ها در خط فرمان'
+sidebarGroup: methods
+sidebarOrder: 9
 ---
 
 # سوئیچ‌های خط فرمان

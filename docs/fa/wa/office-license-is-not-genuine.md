@@ -5,6 +5,9 @@ title: 'دریافت آفیس اصلی'
 description: 'از فوریه 2021، بیلدهای Office Click-to-Run که با KMS فعال می‌شوند، وجود نام سرور KMS را در رجیستری بررسی می‌کنند.'
 date: 2024-08-05
 editLink: true
+sidebarTitle: 'لایسنس آفیس اصل نیست'
+sidebarGroup: technical
+sidebarOrder: 4
 ---
 
 # بنر «دریافت آفیس اصلی»

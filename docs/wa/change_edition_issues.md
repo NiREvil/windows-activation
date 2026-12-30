@@ -5,6 +5,9 @@ title: 'Change Edition Issues'
 description: 'During a Home to Pro upgrade, the script may show some errors'
 date: 2024-04-05
 editLink: true
+sidebarTitle: 'Change Edition Issues'
+sidebarGroup: technical
+sidebarOrder: 7
 ---
 
 # Change Edition Issues

@@ -1,56 +1,51 @@
 <script setup lang="ts">
-import DefaultTheme from 'vitepress/theme';
+import DefaultTheme from 'vitepress/theme-without-fonts';
 import { useData } from 'vitepress';
-import { nextTick, onMounted, onBeforeUnmount, provide, ref, computed } from 'vue';
+import { computed, nextTick, onBeforeUnmount, onMounted, provide, ref } from 'vue';
 
 const { isDark, lang, frontmatter } = useData();
 const isFa = computed(() => lang.value.startsWith('fa'));
+const topLabel = computed(() => (isFa.value ? 'بازگشت به بالا' : 'Back to top'));
 
-/* ------------------------------------------------------------------ */
-/*  Circular reveal when toggling dark mode (View Transitions API)    */
-/* ------------------------------------------------------------------ */
-const enableTransitions = () =>
-  typeof document !== 'undefined' &&
-  'startViewTransition' in document &&
-  window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
-
+// Theme switch: short circular reveal where supported, plain toggle otherwise.
 provide('toggle-appearance', async ({ clientX: x, clientY: y }: MouseEvent) => {
-  if (!enableTransitions()) {
+  const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => { ready: Promise<void> } };
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!doc.startViewTransition || reduce) {
     isDark.value = !isDark.value;
     return;
   }
-  const clipPath = [
-    `circle(0px at ${x}px ${y}px)`,
-    `circle(${Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))}px at ${x}px ${y}px)`,
-  ];
-  await (document as any).startViewTransition(async () => {
+
+  const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  const clip = [`circle(0 at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`];
+
+  await doc.startViewTransition(async () => {
     isDark.value = !isDark.value;
     await nextTick();
   }).ready;
+
   document.documentElement.animate(
-    { clipPath: isDark.value ? clipPath.reverse() : clipPath },
+    { clipPath: isDark.value ? clip.reverse() : clip },
     {
-      duration: 420,
-      easing: 'cubic-bezier(.4,0,.2,1)',
+      duration: 300,
+      easing: 'ease-out',
       pseudoElement: `::view-transition-${isDark.value ? 'old' : 'new'}(root)`,
     },
   );
 });
 
-/* ------------------------------------------------------------------ */
-/*  Reading progress + back-to-top                                    */
-/* ------------------------------------------------------------------ */
 const progress = ref(0);
 const showTop = ref(false);
-let raf = 0;
+let frame = 0;
 
 function onScroll() {
-  cancelAnimationFrame(raf);
-  raf = requestAnimationFrame(() => {
-    const el = document.documentElement;
-    const max = el.scrollHeight - el.clientHeight;
-    progress.value = max > 0 ? Math.min(100, (el.scrollTop / max) * 100) : 0;
-    showTop.value = el.scrollTop > 600;
+  cancelAnimationFrame(frame);
+  frame = requestAnimationFrame(() => {
+    const { scrollTop, scrollHeight, clientHeight } = document.documentElement;
+    const max = scrollHeight - clientHeight;
+    progress.value = max > 0 ? scrollTop / max : 0;
+    showTop.value = scrollTop > 800;
   });
 }
 
@@ -58,24 +53,11 @@ function toTop() {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-/* spotlight that follows the cursor on home feature cards */
-function onPointerMove(e: PointerEvent) {
-  const card = (e.target as HTMLElement | null)?.closest?.('.VPFeature') as HTMLElement | null;
-  if (!card) return;
-  const r = card.getBoundingClientRect();
-  card.style.setProperty('--mx', `${e.clientX - r.left}px`);
-  card.style.setProperty('--my', `${e.clientY - r.top}px`);
-}
-
 onMounted(() => {
   window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('pointermove', onPointerMove, { passive: true });
   onScroll();
 });
-onBeforeUnmount(() => {
-  window.removeEventListener('scroll', onScroll);
-  window.removeEventListener('pointermove', onPointerMove);
-});
+onBeforeUnmount(() => window.removeEventListener('scroll', onScroll));
 </script>
 
 <template>
@@ -84,38 +66,29 @@ onBeforeUnmount(() => {
       <div
         v-if="frontmatter.layout !== 'home'"
         class="reading-progress"
-        :style="{ transform: `scaleX(${progress / 100})` }"
+        :style="{ transform: `scaleX(${progress})` }"
         aria-hidden="true"
       />
     </template>
 
-    <template #home-hero-before>
-      <div class="hero-aurora" aria-hidden="true">
-        <span class="blob blob-1" />
-        <span class="blob blob-2" />
-        <span class="blob blob-3" />
-        <span class="grid-overlay" />
-      </div>
-    </template>
-
     <template #layout-bottom>
-      <Transition name="fade-up">
+      <Transition name="fade">
         <button
           v-show="showTop"
-          class="back-to-top"
           type="button"
-          :aria-label="isFa ? 'بازگشت به بالا' : 'Back to top'"
-          :title="isFa ? 'بازگشت به بالا' : 'Back to top'"
+          class="back-to-top"
+          :aria-label="topLabel"
+          :title="topLabel"
           @click="toTop"
         >
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
             <path
+              d="M12 19V5M6 11l6-6 6 6"
               fill="none"
               stroke="currentColor"
-              stroke-width="2.2"
+              stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              d="M12 19V5M5 12l7-7 7 7"
             />
           </svg>
         </button>

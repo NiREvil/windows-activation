@@ -1,7 +1,7 @@
 import { createContentLoader } from 'vitepress';
 
 const EXCERPT_MAX_LENGTH = 160;
-const MAX_POSTS_PER_LANG = 6;
+const MAX_POSTS_PER_LANG = 7;
 
 function stripHtmlAndTruncate(html, maxLength) {
   if (!html) return '';
@@ -18,10 +18,8 @@ function estimateReadingMinutes(src = '') {
   return Math.max(1, Math.round(words / 200));
 }
 
-/**
- * Collects the newest pages per language for the home pages.
- * URLs are returned WITHOUT the site base — components add it with `withBase`.
- */
+// Newest pages per language for the home page. URLs are base-less;
+// the component adds the base with withBase().
 export default createContentLoader(['wa/*.md', 'fa/wa/*.md'], {
   excerpt: true,
   includeSrc: true,

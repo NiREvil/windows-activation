@@ -5,6 +5,9 @@ title: 'KMS38 Activation'
 description: 'Discover KMS38 Activation – a secure, open-source solution for activating Windows and Office products.'
 date: 2025-04-06
 editLink: true
+sidebarTitle: 'KMS38 Method Details'
+sidebarGroup: methods
+sidebarOrder: 4
 ---
 
 # KMS38 Activation
