@@ -5,9 +5,6 @@ title: 'فعال‌سازی آنلاین KMS'
 description: 'فعال‌سازی آنلاین kms'
 date: 2025-04-06
 editLink: true
-sidebarTitle: 'جزئیات روش Online KMS'
-sidebarGroup: methods
-sidebarOrder: 5
 ---
 
 # فعال‌سازی آنلاین KMS

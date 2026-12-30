@@ -5,9 +5,6 @@ title: 'مشکلات تغییر نسخه'
 description: 'در حین ارتقاء از نسخه Home به Pro، اسکریپت ممکن است خطاهایی را نشان دهد'
 date: 2024-04-05
 editLink: true
-sidebarTitle: 'مشکلات تغییر نسخه'
-sidebarGroup: technical
-sidebarOrder: 7
 ---
 
 # مشکلات تغییر نسخه
@@ -40,4 +37,4 @@ Exception calling "_DismSet Edition" with "6" argument(s): "Element not found. (
 
 :::
 
-[1]: https://massgrave.dev/in-place_repair_upgrade
+[1]: https://gravesoft.dev/in-place_repair_upgrade

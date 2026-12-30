@@ -5,9 +5,6 @@ title: 'مشکل سرورهای لایسنس'
 description: 'در برخی موارد، فعال‌سازی HWID ممکن است به دلیل عدم اتصال سیستم به سرورهای لایسنس HWID با شکست مواجه شود.'
 date: 2023-02-11
 editLink: true
-sidebarTitle: 'مشکل سرورهای لایسنس'
-sidebarGroup: technical
-sidebarOrder: 5
 ---
 
 # مشکل سرورهای لایسنس

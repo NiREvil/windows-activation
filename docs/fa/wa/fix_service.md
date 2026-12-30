@@ -5,9 +5,6 @@ title: 'تعمیر سرویس‌های ویندوز'
 description: 'اگر اسکریپت نشان داد که سرویس -sppsvc- خراب است، مراحل را دنبال کنید'
 date: 2024-02-05
 editLink: true
-sidebarTitle: 'رفع مشکل سرویس‌های ویندوز'
-sidebarGroup: technical
-sidebarOrder: 10
 ---
 
 # تعمیر سرویس‌های ویندوز

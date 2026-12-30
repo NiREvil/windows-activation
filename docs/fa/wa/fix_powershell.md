@@ -5,9 +5,6 @@ title: 'رفع مشکلات Powershell'
 description: 'اسکریپت‌ها ممکن است خطایی مربوط به عدم کارکرد پاورشل نشان دهند.'
 date: 2024-04-12
 editelink: true
-sidebarTitle: 'رفع مشکل پاورشل'
-sidebarGroup: technical
-sidebarOrder: 9
 ---
 
 # رفع مشکل PowerShell
