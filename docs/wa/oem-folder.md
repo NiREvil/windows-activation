@@ -5,6 +5,9 @@ title: "OEM Folder"
 description: ""
 date: 2025-05-06
 editLink: true
+sidebarTitle: '$OEM$ Folders'
+sidebarGroup: methods
+sidebarOrder: 8
 ---
 
 # $OEM$ Folders  
@@ -84,10 +87,10 @@ KMS38 has been removed from current MAS releases and no longer works on Windows 
 
 ::: details  Click here to see the details
 
-- **HWID:** A digital license is stored on Microsoft's servers and tied to your hardware. It cannot be "removed" in the traditional sense. A major hardware change (like the motherboard) will invalidate it.  To return to an unactivated state, you can install a generic KMS key.  [Extended details](./en/hwid)
+- **HWID:** A digital license is stored on Microsoft's servers and tied to your hardware. It cannot be "removed" in the traditional sense. A major hardware change (like the motherboard) will invalidate it.  To return to an unactivated state, you can install a generic KMS key.  [Extended details](./hwid)
 - **Online KMS / Ohook:** Use the corresponding "Uninstall" or "Remove" option within the MAS script menu, then run the "Fix Licensing" option from the Troubleshoot menu. [Online KMS details](./online_kms)
 - **KMS38:** Use the "Fix Licensing" option from the MAS Troubleshoot menu. [Legacy KMS38 details](./kms38)
-- **TSforge:** This method only appends data and doesn't install files. To reset it, simply run the "Fix Licensing" option from the Troubleshoot menu in the MAS script.  [TSforge details](./en/tsforge)  
+- **TSforge:** This method only appends data and doesn't install files. To reset it, simply run the "Fix Licensing" option from the Troubleshoot menu in the MAS script.  [TSforge details](./tsforge)  
 
 :::
 

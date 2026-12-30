@@ -4,6 +4,9 @@ outline: deep
 title: 'Windows Vista Downloads'
 description: 'Find Windows Vista installation media and lifecycle information.'
 editLink: true
+sidebarTitle: 'Windows Vista Downloads'
+sidebarGroup: downloads
+sidebarOrder: 6
 ---
 
 # Windows Vista Downloads

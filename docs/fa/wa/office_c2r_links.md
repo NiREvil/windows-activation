@@ -6,6 +6,9 @@ dir: rtl
 title: 'دانلود Office Click-to-Run'
 description: 'دسترسی به نصب‌کننده‌ها و گزینه‌های فعلی Office Click-to-Run'
 editLink: true
+sidebarTitle: 'دانلود Office C2R'
+sidebarGroup: downloads
+sidebarOrder: 5
 ---
 
 # دانلود Office Click-to-Run

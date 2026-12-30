@@ -4,6 +4,7 @@ outline: deep
 title: 'Guide links'
 description: 'If you are facing any error, the script should tell you which guide you need to follow'
 date: 2024-06-09
+sidebarHide: true
 ---
 
 # Guides

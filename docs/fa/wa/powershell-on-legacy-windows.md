@@ -6,6 +6,9 @@ dir: rtl
 title: 'PowerShell در ویندوزهای قدیمی'
 description: 'پیش‌نیازها و پیوند دریافت PowerShell 2.0 برای نسخه‌های قدیمی ویندوز'
 editLink: true
+sidebarTitle: 'PowerShell در ویندوزهای قدیمی'
+sidebarGroup: downloads
+sidebarOrder: 8
 ---
 
 # PowerShell در ویندوزهای قدیمی

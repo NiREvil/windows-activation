@@ -6,6 +6,9 @@ dir: rtl
 title: 'تاریخچه تغییرات MAS'
 description: 'مروری بر تغییرات نسخه‌های اخیر Microsoft Activation Scripts'
 editLink: true
+sidebarTitle: 'تاریخچه تغییرات MAS'
+sidebarGroup: downloads
+sidebarOrder: 2
 ---
 
 # تاریخچه تغییرات MAS

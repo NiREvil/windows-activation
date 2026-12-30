@@ -5,6 +5,9 @@ title: 'FAQ'
 description: 'Frequently Asked Questions about Activation Methods' 
 date: 2025-02-04
 editLink: true
+sidebarTitle: 'FAQ'
+sidebarGroup: support
+sidebarOrder: 2
 ---
 
 # Frequently Asked Questions (FAQ)

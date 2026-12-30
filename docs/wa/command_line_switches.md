@@ -5,6 +5,9 @@ title: 'Command Line Switches'
 description: 'You can use the switches in AEG AIO, separate files version and in Powershell one-liner to run in unattended mode.'
 date: 2023-02-06
 editLink: true
+sidebarTitle: 'Switches in Command line'
+sidebarGroup: methods
+sidebarOrder: 9
 ---
 
 # Command Line Switches

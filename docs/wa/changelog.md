@@ -4,6 +4,9 @@ outline: deep
 title: 'MAS Changelog'
 description: 'Recent changes to Microsoft Activation Scripts.'
 editLink: true
+sidebarTitle: 'MAS Changelog'
+sidebarGroup: downloads
+sidebarOrder: 12
 ---
 
 # MAS Changelog

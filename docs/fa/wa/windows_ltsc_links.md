@@ -7,6 +7,7 @@ title: 'دانلود Windows LTSC'
 description: 'راهنمای انتخاب نسخه‌های Windows LTSC و پیوندهای دانلود رسانه اصلی'
 date: 2025-04-19
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود Windows LTSC

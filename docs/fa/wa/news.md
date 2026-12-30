@@ -6,6 +6,9 @@ dir: rtl
 title: 'اخبار MAS'
 description: 'اعلان‌ها و به‌روزرسانی‌های مهم پروژه MAS'
 editLink: true
+sidebarTitle: 'اخبار MAS'
+sidebarGroup: downloads
+sidebarOrder: 13
 ---
 
 # اخبار MAS

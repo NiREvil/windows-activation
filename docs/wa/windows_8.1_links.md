@@ -5,6 +5,7 @@ title: 'Windows 8.1 Download'
 description: 'All download links lead to genuine files only'
 date: 2025-01-19
 editLink: true
+sidebarHide: true
 ---
 
 # Windows 8.1 Download Links

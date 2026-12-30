@@ -1,3 +1,9 @@
+---
+sidebarTitle: 'آپگرید تعمیری در محل'
+sidebarGroup: technical
+sidebarOrder: 12
+---
+
 # ارتقاء تعمیری درجا
 
 

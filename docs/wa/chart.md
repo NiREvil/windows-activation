@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: chart, comparison, which one is the best, hwid or kms, kms, hwid, tsforge, ohook, online kms
+sidebarTitle: 'Methods Chart'
+sidebarGroup: guides
+sidebarOrder: 3
 ---
 
 # Activation Methods Chart

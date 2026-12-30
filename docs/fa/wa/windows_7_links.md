@@ -7,6 +7,7 @@ title: 'دانلود ویندوز 7'
 description: 'پیوندهای دریافت ویندوز 7 به فایل‌های اصلی می‌رسند'
 date: 2024-01-19
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود ویندوز 7

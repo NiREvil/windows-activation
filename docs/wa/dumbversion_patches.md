@@ -4,6 +4,9 @@ outline: deep
 title: 'DumbVersion Patches'
 description: 'Apply a DumbVersion patch to a compatible Windows ISO.'
 editLink: true
+sidebarTitle: 'DumbVersion Patches'
+sidebarGroup: downloads
+sidebarOrder: 8
 ---
 
 # DumbVersion Patches

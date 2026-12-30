@@ -4,6 +4,9 @@ outline: deep
 title: 'Update a Windows ISO'
 description: 'Add current cumulative updates to a Windows installation image.'
 editLink: true
+sidebarTitle: 'Update a Windows ISO'
+sidebarGroup: downloads
+sidebarOrder: 7
 ---
 
 # Update a Windows ISO

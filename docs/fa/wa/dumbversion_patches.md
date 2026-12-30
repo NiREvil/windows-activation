@@ -6,6 +6,9 @@ dir: rtl
 title: 'وصله‌های DumbVersion'
 description: 'اعمال وصله DumbVersion روی ISO ویندوز سازگار'
 editLink: true
+sidebarTitle: 'وصله‌های DumbVersion'
+sidebarGroup: downloads
+sidebarOrder: 4
 ---
 
 # وصله‌های DumbVersion

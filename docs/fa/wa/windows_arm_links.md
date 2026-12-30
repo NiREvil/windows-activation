@@ -7,6 +7,7 @@ title: 'دانلود ویندوز ARM64'
 description: 'پیوندهای دریافت ویندوز ARM64 به فایل‌های اصلی می‌رسند'
 date: 2025-04-19
 editLink: true
+sidebarHide: true
 ---
 
 # پیوندهای دانلود ویندوز ARM64

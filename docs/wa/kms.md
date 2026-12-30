@@ -18,6 +18,9 @@ head:
   - - meta
     - property: og:description
       content: Use a KMS host provided by your organization's licensing administrator.
+sidebarTitle: 'KMS Activation'
+sidebarGroup: guides
+sidebarOrder: 2
 ---
 
 # KMS Activation guide

@@ -7,6 +7,7 @@ title: 'دانلود ویندوز 11'
 description: 'پیوندهای دریافت ویندوز 11 به فایل‌های اصلی می‌رسند'
 date: 2025-05-21
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود ویندوز 11

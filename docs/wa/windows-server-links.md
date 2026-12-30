@@ -4,6 +4,9 @@ outline: deep
 title: 'Windows Server Downloads'
 description: 'Find Windows Server installation media and official evaluation resources.'
 editLink: true
+sidebarTitle: 'Windows Server Downloads'
+sidebarGroup: downloads
+sidebarOrder: 4
 ---
 
 # Windows Server Downloads

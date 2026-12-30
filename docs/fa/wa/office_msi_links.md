@@ -6,6 +6,9 @@ dir: rtl
 title: 'نصب‌کننده‌های Office MSI'
 description: 'اطلاعات رسانه نصب نسخه‌های قدیمی مبتنی بر MSI آفیس'
 editLink: true
+sidebarTitle: 'نصب‌کننده‌های Office MSI'
+sidebarGroup: downloads
+sidebarOrder: 7
 ---
 
 # نصب‌کننده‌های Office MSI

@@ -1,3 +1,9 @@
+---
+sidebarTitle: 'In-place Repair Upgrade'
+sidebarGroup: technical
+sidebarOrder: 12
+---
+
 # In-place Repair Upgrade
 
 

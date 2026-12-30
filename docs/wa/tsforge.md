@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: windows activation, office 2013, windows 10, windows 11, hwid or kms, kms, hwid, tsforge
+sidebarTitle: 'TSforge Method Details'
+sidebarGroup: methods
+sidebarOrder: 3
 ---
 
 # TSforge Activation  
@@ -68,7 +71,7 @@ head:
   - Windows 8.1/10/11 - `C:\Windows\System32\spp\store\2.0\tokens.dat`
 - In normal product key installation and phone activation, associated cache data is written to the physical store and token store. Said phone activation data is [cryptographically checked][1] against the Installation ID before being written. When SPP relaunches, it is only given a very basic check against the current Hardware ID.
 - By writing forged cache data directly to the physical store and token store, we can bypass both checks, causing SPP to believe it installed a fake product key and/or confirmation ID.
-- To bypass checks for hardware changes, a [Hardware ID](./Hwid#hardware-id) with a threshold of 0 is included in this forged data.
+- To bypass checks for hardware changes, a [Hardware ID](./hwid#hardware-id) with a threshold of 0 is included in this forged data.
 - On Windows 7, the fake product key data does not contain a value known as the "Key Unique ID". This value is required for both WAT and online activation, so removing it causes both to be non-functional, preventing WAT from triggering de-activation.
 - The presence of valid product key and confirmation ID data causes SPP to activate the specified product as long as it is capable of phone activation.
 - This process is implemented as the ZeroCID option in [TSforge][2]

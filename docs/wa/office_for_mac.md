@@ -4,6 +4,9 @@ outline: deep
 title: 'Office for Mac'
 description: 'Install Microsoft Office for Mac from official Microsoft sources.'
 editLink: true
+sidebarTitle: 'Office for Mac'
+sidebarGroup: downloads
+sidebarOrder: 3
 ---
 
 # Office for Mac

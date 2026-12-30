@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: فعال‌سازی ویندوز, آفیس 2013, ویندوز 10, ویندوز 11, hwid یا kms, kms, hwid, tsforge
+sidebarTitle: 'جزئیات روش TSforge'
+sidebarGroup: methods
+sidebarOrder: 3
 ---
 
 # فعال‌سازی TSforge

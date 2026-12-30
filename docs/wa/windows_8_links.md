@@ -4,6 +4,9 @@ outline: deep
 title: 'Windows 8 Downloads'
 description: 'Find Windows 8 installation media and lifecycle information.'
 editLink: true
+sidebarTitle: 'Windows 8 Downloads'
+sidebarGroup: downloads
+sidebarOrder: 5
 ---
 
 # Windows 8 Downloads

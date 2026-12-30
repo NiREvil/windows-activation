@@ -4,6 +4,9 @@ outline: deep
 title: 'MAS News'
 description: 'Announcements and noteworthy updates from the MAS project.'
 editLink: true
+sidebarTitle: 'MAS News'
+sidebarGroup: downloads
+sidebarOrder: 13
 ---
 
 # MAS News

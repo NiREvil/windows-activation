@@ -5,6 +5,9 @@ title: 'Get genuine Office'
 description: 'Office Click-to-Run builds since February 2021, that are activated with KMS check the existence of a KMS server name in the registry'
 date: 2024-08-05
 editLink: true
+sidebarTitle: 'Office License Is Not Genuine'
+sidebarGroup: technical
+sidebarOrder: 4
 ---
 
 # 'Get genuine Office' banner

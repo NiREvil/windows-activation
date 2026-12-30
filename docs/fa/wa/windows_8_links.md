@@ -6,6 +6,9 @@ dir: rtl
 title: 'دانلود ویندوز 8'
 description: 'دسترسی به رسانه نصب و اطلاعات چرخه پشتیبانی ویندوز 8'
 editLink: true
+sidebarTitle: 'دانلود ویندوز 8'
+sidebarGroup: downloads
+sidebarOrder: 11
 ---
 
 # دانلود ویندوز 8

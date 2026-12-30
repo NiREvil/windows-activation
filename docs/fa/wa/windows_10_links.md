@@ -7,6 +7,7 @@ title: 'دانلود ویندوز 10'
 description: 'پیوندهای دریافت ویندوز 10 به فایل‌های اصلی می‌رسند'
 date: 2025-05-19
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود ویندوز 10

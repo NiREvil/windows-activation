@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: clean install, infection, infected windows, malware, genuine, remove malware
+sidebarTitle: 'Clean Install Windows'
+sidebarGroup: technical
+sidebarOrder: 3
 ---
 
 ## Prerequisites  

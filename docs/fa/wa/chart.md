@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: chart, چارت فعال‌سازی ,انواع روش‌ها,  hwid or kms, kms, hwid, tsforge
+sidebarTitle: 'مقایسه انواع روش‌ها'
+sidebarGroup: guides
+sidebarOrder: 3
 ---
 
 ## جدول روش‌های فعال‌سازی

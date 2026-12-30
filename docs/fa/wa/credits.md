@@ -5,6 +5,9 @@ title: 'قدردانی'
 description: 'این پروژه بدون کمک مهربانانه و استفاده از ابزارها و اسکریپت‌های توسعه‌دهندگان محترم دیگر امکان‌پذیر نبود'
 date: 2022-02-02
 editLink: true
+sidebarTitle: 'منابع'
+sidebarGroup: support
+sidebarOrder: 3
 ---
 # قدردانی
 

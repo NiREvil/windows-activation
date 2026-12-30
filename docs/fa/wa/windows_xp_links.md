@@ -7,6 +7,7 @@ title: 'دانلود ویندوز XP'
 description: 'پیوندهای دریافت ویندوز XP به فایل‌های اصلی می‌رسند'
 date: 2024-01-19
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود ویندوز XP

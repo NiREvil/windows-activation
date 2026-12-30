@@ -5,6 +5,9 @@ title: 'نصب سفارشی Office C2R'
 description: 'روش نصب سفارشی آفیس'
 date: 2025-05-08
 editLink: true
+sidebarTitle: 'نصب سفارشی Office c2r'
+sidebarGroup: technical
+sidebarOrder: 13
 ---
 
 # نصب سفارشی Office C2R

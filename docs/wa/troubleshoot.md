@@ -9,6 +9,9 @@ head:
   - - meta
     - name: description
       content: troubleshoot, discussion, errors
+sidebarTitle: 'Troubleshoot'
+sidebarGroup: support
+sidebarOrder: 1
 ---
 
 ## Troubleshooting

@@ -6,6 +6,9 @@ dir: rtl
 title: 'دانلود Windows Server'
 description: 'دسترسی به رسانه نصب و منابع ارزیابی رسمی Windows Server'
 editLink: true
+sidebarTitle: 'دانلود Windows Server'
+sidebarGroup: downloads
+sidebarOrder: 10
 ---
 
 # دانلود Windows Server

@@ -5,6 +5,9 @@ title: 'Windows 10 Updates ——After End Of Life——'
 description: 'This document explains how users can receive official updates after the retirement date of Windows 10 on October 14, 2025'
 date: 2025-07-30
 editLink: true
+sidebarTitle: 'Win 10 After End-Of-Life'
+sidebarGroup: technical
+sidebarOrder: 1
 ---
 
 # Windows 10 Updates After End-Of-Life

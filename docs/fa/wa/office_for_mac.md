@@ -6,6 +6,9 @@ dir: rtl
 title: 'آفیس برای مک'
 description: 'نصب Microsoft Office برای Mac از منابع رسمی مایکروسافت'
 editLink: true
+sidebarTitle: 'آفیس برای مک'
+sidebarGroup: downloads
+sidebarOrder: 6
 ---
 
 # آفیس برای مک

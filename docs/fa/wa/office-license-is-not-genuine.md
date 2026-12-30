@@ -7,6 +7,9 @@ title: 'بنر Get genuine Office'
 description: 'علت نمایش پیام اصالت آفیس و راهکار کاربران دارای مجوز حجمی'
 date: 2024-08-05
 editLink: true
+sidebarTitle: 'لایسنس آفیس اصل نیست'
+sidebarGroup: technical
+sidebarOrder: 4
 ---
 
 # بنر «Get genuine Office»

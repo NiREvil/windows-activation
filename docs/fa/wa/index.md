@@ -20,6 +20,9 @@ head:
   - - meta
     - property: og:description
       content: روش‌های پشتیبانی‌شده در Microsoft Activation Scripts به همراه راهنمای ویندوز و آفیس
+sidebarTitle: 'فعال‌سازی با روش HWID'
+sidebarGroup: guides
+sidebarOrder: 1
 ---
 
 # راهنمای جامع فعال‌سازی ویندوز و آفیس

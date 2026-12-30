@@ -4,6 +4,9 @@ outline: deep
 title: 'Office MSI Installers'
 description: 'Information about legacy MSI-based Office installation media.'
 editLink: true
+sidebarTitle: 'Office MSI Installers'
+sidebarGroup: downloads
+sidebarOrder: 2
 ---
 
 # Office MSI Installers

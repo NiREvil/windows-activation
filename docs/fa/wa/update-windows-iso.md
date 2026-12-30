@@ -6,6 +6,9 @@ dir: rtl
 title: 'به‌روزرسانی ISO ویندوز'
 description: 'افزودن به‌روزرسانی‌های تجمعی جدید به تصویر نصب ویندوز'
 editLink: true
+sidebarTitle: 'به‌روزرسانی ISO ویندوز'
+sidebarGroup: downloads
+sidebarOrder: 9
 ---
 
 # به‌روزرسانی ISO ویندوز

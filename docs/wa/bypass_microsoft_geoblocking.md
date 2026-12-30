@@ -4,6 +4,9 @@ outline: deep
 title: 'Regional Access to Microsoft Downloads'
 description: 'Troubleshoot Office download errors caused by regional access restrictions.'
 editLink: true
+sidebarTitle: 'Regional Download Guidance'
+sidebarGroup: downloads
+sidebarOrder: 11
 ---
 
 # Regional Access to Microsoft Downloads

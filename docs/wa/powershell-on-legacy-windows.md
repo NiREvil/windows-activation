@@ -4,6 +4,9 @@ outline: deep
 title: 'PowerShell on Legacy Windows'
 description: 'Microsoft PowerShell 2.0 prerequisites and download links for older Windows versions.'
 editLink: true
+sidebarTitle: 'PowerShell on Legacy Windows'
+sidebarGroup: downloads
+sidebarOrder: 9
 ---
 
 # PowerShell on Legacy Windows

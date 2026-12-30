@@ -5,6 +5,9 @@ title: 'مستندات قدیمی KMS38'
 description: 'اطلاعات سازگاری و مستندات آرشیوی روش قدیمی KMS38'
 date: 2025-03-06
 editLink: true
+sidebarTitle: 'جزئیات روش KMS38'
+sidebarGroup: methods
+sidebarOrder: 4
 ---
 
 # فعال‌سازی KMS38

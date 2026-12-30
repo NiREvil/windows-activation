@@ -5,6 +5,9 @@ title: 'KMS38 Activation'
 description: 'Legacy KMS38 documentation and compatibility notes for older Windows builds.'
 date: 2025-04-06
 editLink: true
+sidebarTitle: 'KMS38 Method Details'
+sidebarGroup: methods
+sidebarOrder: 4
 ---
 
 # KMS38 Activation

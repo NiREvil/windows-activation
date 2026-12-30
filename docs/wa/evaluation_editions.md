@@ -5,6 +5,9 @@ title: 'Windows Evaluation Editions'
 description: 'A complete guide to Windows Evaluation Editions for IT professionals, plus Persian translation.'
 date: 2023-02-05
 editLink: true
+sidebarTitle: 'Evaluation Editions'
+sidebarGroup: technical
+sidebarOrder: 8
 ---
 
 # Windows Evaluation Editions

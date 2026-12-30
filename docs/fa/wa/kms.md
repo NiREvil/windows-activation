@@ -18,6 +18,9 @@ head:
   - - meta
     - property: og:description
       content: استفاده از سرور KMS ارائه‌شده توسط مدیر لایسنس سازمان
+sidebarTitle: 'فعال‌سازی با روش KMS'
+sidebarGroup: guides
+sidebarOrder: 2
 ---
 
 # راهنمای KMS

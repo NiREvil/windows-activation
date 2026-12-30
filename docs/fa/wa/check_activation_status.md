@@ -6,6 +6,9 @@ dir: rtl
 title: 'بررسی وضعیت فعال‌سازی ویندوز و آفیس'
 description: 'استفاده از پروژه Check Activation Status برای مشاهده اطلاعات مجوز ویندوز و آفیس'
 editLink: true
+sidebarTitle: 'بررسی وضعیت فعال‌سازی'
+sidebarGroup: downloads
+sidebarOrder: 3
 ---
 
 # بررسی وضعیت فعال‌سازی

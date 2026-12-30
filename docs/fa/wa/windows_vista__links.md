@@ -6,6 +6,9 @@ dir: rtl
 title: 'دانلود ویندوز ویستا'
 description: 'دسترسی به رسانه نصب و اطلاعات چرخه پشتیبانی ویندوز ویستا'
 editLink: true
+sidebarTitle: 'دانلود ویندوز ویستا'
+sidebarGroup: downloads
+sidebarOrder: 12
 ---
 
 # دانلود ویندوز ویستا

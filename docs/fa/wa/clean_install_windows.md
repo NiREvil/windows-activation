@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: نصب تمیز, ویندوز, نصب مجدد برنامه‌ها، بکاپ گیری از اطلاعات
+sidebarTitle: 'نصب تمیز و اصولی ویندوز'
+sidebarGroup: technical
+sidebarOrder: 3
 ---
 
 ## پیش‌نیازها

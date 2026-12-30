@@ -4,6 +4,9 @@ outline: deep
 title: 'Office Click-to-Run Downloads'
 description: 'Find current Office Click-to-Run installers and product options.'
 editLink: true
+sidebarTitle: 'Office C2R Downloads'
+sidebarGroup: downloads
+sidebarOrder: 1
 ---
 
 # Office Click-to-Run Downloads

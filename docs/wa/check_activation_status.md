@@ -4,6 +4,9 @@ outline: deep
 title: 'Check Windows and Office Activation Status'
 description: 'Use the Check Activation Status project to inspect Windows and Office licensing information.'
 editLink: true
+sidebarTitle: 'Check Activation Status'
+sidebarGroup: downloads
+sidebarOrder: 10
 ---
 
 # Check Activation Status
