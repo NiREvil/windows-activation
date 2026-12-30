@@ -18,6 +18,9 @@ head:
   - - meta
     - property: og:description
       content: راهنمای کامل منبع باز برای فعال‌سازی ویندوز 10/11 با استفاده از ابزارهای قابل اعتماد مانند HWID
+sidebarTitle: 'جزئیات روش HWID'
+sidebarGroup: methods
+sidebarOrder: 1
 ---
 
 # فعال‌سازی HWID

@@ -5,6 +5,7 @@ title: 'Windows 7 Download'
 description: 'All download links lead to genuine files only'
 date: 20234-01-19
 editLink: true
+sidebarHide: true
 ---
 
 # Windows 7 Download

@@ -5,6 +5,7 @@ title: 'Windows 11 Download'
 description: 'All download links lead to genuine files only'
 date: 2025-05-21
 editLink: true
+sidebarHide: true
 ---
 
 # Windows 11 Download

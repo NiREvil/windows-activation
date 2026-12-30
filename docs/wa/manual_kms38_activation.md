@@ -5,6 +5,9 @@ title: 'Manual KMS38 Activation'
 description: 'This page is intended for users who do not want to use the script for any reason and would rather perform the KMS38 activation process themselves'
 date: 2023-03-07
 editLink: true
+sidebarTitle: 'Manual KMS38 activation'
+sidebarGroup: manual
+sidebarOrder: 3
 ---
 
 

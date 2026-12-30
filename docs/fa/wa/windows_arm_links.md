@@ -7,6 +7,7 @@ title: 'دانلود ویندوز ARM64'
 description: 'تمام لینک‌های دانلود فقط به فایل‌های اصلی منتهی می‌شوند'
 date: 2025-01-19
 editLink: true
+sidebarHide: true
 ---
 
 # دانلود ویندوز ARM64

@@ -5,6 +5,9 @@ title: "OEM Folder"
 description: ""
 date: 2025-05-06
 editLink: true
+sidebarTitle: '$OEM$ Folders'
+sidebarGroup: methods
+sidebarOrder: 8
 ---
 
 # $OEM$ Folders  

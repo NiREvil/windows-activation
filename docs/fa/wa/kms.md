@@ -18,6 +18,9 @@ head:
   - - meta
     - property: og:description
       content: آموزش کامل و ساده برای فعال‌سازی قانونی و قابل تمدید ویندوز با روش رسمی KMS
+sidebarTitle: 'فعال‌سازی با روش KMS'
+sidebarGroup: guides
+sidebarOrder: 2
 ---
 
 # فعال‌سازی ویندوز با روش KMS

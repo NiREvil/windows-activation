@@ -5,6 +5,7 @@ title: 'Windows XP Download'
 description: 'All download links lead to genuine files only'
 date: 2024-01-19
 editLink: true
+sidebarHide: true
 ---
 
 # Windows XP Download

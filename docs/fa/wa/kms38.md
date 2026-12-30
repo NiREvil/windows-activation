@@ -5,6 +5,9 @@ title: 'فعال‌سازی KMS38'
 description: 'فعال‌سازی KMS38 را کشف کنید - یک راه‌حل امن و منبع باز برای فعال‌سازی محصولات ویندوز و آفیس.'
 date: 2025-03-06
 editLink: true
+sidebarTitle: 'جزئیات روش KMS38'
+sidebarGroup: methods
+sidebarOrder: 4
 ---
 
 # فعال‌سازی KMS38

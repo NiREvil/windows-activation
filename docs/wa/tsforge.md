@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: windows activation, office 2013, windows 10, windows 11, hwid or kms, kms, hwid, tsforge
+sidebarTitle: 'TSforge Method Details'
+sidebarGroup: methods
+sidebarOrder: 3
 ---
 
 # TSforge Activation  

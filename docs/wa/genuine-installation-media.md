@@ -5,6 +5,9 @@ title: 'Download Windows — Office'
 description: 'All download links available on our website lead to genuine files only'
 date: 2025-01-05
 editLink: true
+sidebarTitle: 'Download Windows / Office'
+sidebarGroup: guides
+sidebarOrder: 4
 ---
 
 # Download Windows / Office

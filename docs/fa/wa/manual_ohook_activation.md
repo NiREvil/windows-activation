@@ -5,6 +5,9 @@ title: 'فعالسازی دستی Ohook'
 description: 'این صفحه برای کاربرانی در نظر گرفته شده است که به هر دلیلی نمی‌خواهند از اسکریپت استفاده کنند و ترجیح می‌دهند خودشان فرآیند فعال‌سازی Ohook را انجام دهند.'
 date: 2024-02-11
 editLink: true
+sidebarTitle: 'نصب دستی Ohook'
+sidebarGroup: manual
+sidebarOrder: 2
 ---
 
 # Ohook
