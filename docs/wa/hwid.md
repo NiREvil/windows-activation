@@ -104,7 +104,7 @@ Now a question, can Microsoft block the new requests or revoke already establish
 ::: tip Info
 
 - Systems in all architectures (x86, x64 and arm64) are supported.
-- Any evaluation version of Windows (i.e. 'EVAL' LTSB/C) [cannot be activated](/evaluation_editions) beyond the evaluation period. You can use TSforge option in MAS to reset the activation any given time.
+- Any evaluation version of Windows (i.e. 'EVAL' LTSB/C) [cannot be activated](./evaluation_editions) beyond the evaluation period. You can use TSforge option in MAS to reset the activation any given time.
 - IoTEnterpriseS (LTSC) 2021 key will be used to activate the unsupported EnterpriseS (LTSC) 2021 edition.
 - IoTEnterpriseS (LTSC) 2024 key will be used to activate the unsupported EnterpriseS (LTSC) 2024 edition.
 - Windows Server does not support HWID activation.
@@ -125,7 +125,7 @@ Now a question, can Microsoft block the new requests or revoke already establish
 
 **What if you just want to keep Windows in the unactivated stage?**
 
-- To do that, you can install the [KMS key](/kms38#supported-products) in the Windows settings activation page
+- To do that, you can install the [KMS key](./kms38#supported-products) in the Windows settings activation page
   Or
 - Change the edition using Change Windows edition option in MAS.
 - **Note:**
@@ -136,13 +136,13 @@ Now a question, can Microsoft block the new requests or revoke already establish
 
 ### Command line Switches
 
-- Check [here - Command line switches](/command_line_switches).
+- Check [here - Command line switches](./command_line_switches).
 
 <br/>
 
 ### Manual Activation
 
-- Check [here - Manual hwid activation](/manual_hwid_activation).
+- Check [here - Manual hwid activation](./manual_hwid_activation).
 
 <br/>
 
@@ -249,7 +249,7 @@ C:\Files\gatherosstatemodified.exe /c Pfn=$value`;PKeyIID=4651452171313143042643
 ## Setup Preactivate
 
 - Check the Extract OEM option in the MAS `Extras` section if you want pre-activated Windows installation.
-- Further, read [here - OEM Folder](/oem-folder).
+- Further, read [here - OEM Folder](./oem-folder).
 
 <hr/>
 

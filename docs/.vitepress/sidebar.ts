@@ -8,7 +8,7 @@ import type { DefaultTheme } from 'vitepress';
 // next build, no config edit needed:
 //
 //   sidebarTitle: 'Fix Powershell'   label in the sidebar (falls back to title:)
-//   sidebarGroup: technical          one of the keys in `groups` below
+//   sidebarGroup: technical          guides | methods | technical | manual | downloads | support
 //   sidebarOrder: 9                  position inside the group (optional)
 //   sidebarHide: true                keep the page out of the sidebar
 //
@@ -23,6 +23,7 @@ const groups: Record<Lang, { key: string; text: string }[]> = {
     { key: 'methods', text: 'Activation Methods' },
     { key: 'technical', text: 'Technical Details' },
     { key: 'manual', text: 'Manual Activation Guides' },
+    { key: 'downloads', text: 'Downloads and Reference' },
     { key: 'support', text: 'Support' },
   ],
   fa: [
@@ -30,6 +31,7 @@ const groups: Record<Lang, { key: string; text: string }[]> = {
     { key: 'methods', text: 'روش‌های فعال‌سازی' },
     { key: 'technical', text: 'جزئیات فنی' },
     { key: 'manual', text: 'راهنمای فعال‌سازی دستی' },
+    { key: 'downloads', text: 'دانلودها و منابع' },
     { key: 'support', text: 'پشتیبانی' },
   ],
 };

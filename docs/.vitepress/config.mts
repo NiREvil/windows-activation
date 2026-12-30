@@ -40,7 +40,7 @@ const searchFa: Partial<Omit<DefaultTheme.LocalSearchOptions, 'locales'>> = {
 export default defineConfig({
   base,
   cleanUrls: true,
-  ignoreDeadLinks: true,
+  ignoreDeadLinks: false,
   lastUpdated: true,
   metaChunk: true,
 
