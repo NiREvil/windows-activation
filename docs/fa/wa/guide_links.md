@@ -31,4 +31,4 @@ sidebarHide: true
 
 <hr/>
 
-[1]: https://gravesoft.dev/bypass-russian-geoblock
+[1]: https://massgrave.dev/bypass_microsoft_geoblocking

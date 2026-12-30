@@ -31,4 +31,4 @@ The script should tell you which guide you need to follow. If you are unsure, we
 
 <hr/>
 
-[1]: https://gravesoft.dev/bypass-russian-geoblock
+[1]: https://massgrave.dev/bypass_microsoft_geoblocking

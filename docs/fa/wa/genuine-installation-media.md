@@ -155,8 +155,8 @@ ISO مصرف‌کننده شامل تمام نسخه‌ها مانند Home، Pr
 [1]: https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso
 [2]: https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver
 [3]: https://www.microsoft.com/en-us/windowsinsider/getting-started
-[4]: https://gravesoft.dev/office_c2r_links
-[5]: https://gravesoft.dev/office_c2r_custom
+[4]: https://massgrave.dev/office_c2r_links
+[5]: https://massgrave.dev/office_c2r_custom
 [6]: https://www.microsoft.com/en-us/software-download
 [7]: https://visualstudio.microsoft.com/subscriptions/
 [8]: https://learn.microsoft.com/en-us/licensing/vlsc-faqs-home-page

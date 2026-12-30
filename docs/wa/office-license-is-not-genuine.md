@@ -80,4 +80,4 @@ You can find this option in [MAS](./index#step2) under Change Office edition opt
 :::
 
 [1]: https://github.com/abbodi1406/KMS_VL_ALL_AIO/
-[2]: https://gravesoft.dev/office_c2r_custom
+[2]: https://massgrave.dev/office_c2r_custom

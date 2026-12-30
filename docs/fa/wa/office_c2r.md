@@ -78,7 +78,7 @@ sidebarOrder: 13
 
 :::
 
-[1]: https://gravesoft.dev/office_c2r_links
+[1]: https://massgrave.dev/office_c2r_links
 [2]: https://github.com/abbodi1406/WHD/raw/master/scripts/OfficeScrubber_13.zip
 [3]: https://officecdn.microsoft.com/pr/wsus/setup.exe
 [4]: https://config.office.com/deploymentsettings
