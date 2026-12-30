@@ -5,9 +5,6 @@ title: 'Manual Ohook Activation'
 description: 'This page is intended for users who do not want to use the script for any reason and would rather perform the Ohook activation process themselves.'
 date: 2024-02-11
 editLink: true
-sidebarTitle: 'Manual Ohook activation'
-sidebarGroup: manual
-sidebarOrder: 2
 ---
 
 # Ohook

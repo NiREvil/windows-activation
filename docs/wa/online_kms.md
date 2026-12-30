@@ -5,9 +5,6 @@ title: 'Online KMS Activation'
 description: 'KMS activates Windows – Office for 180 Days, For Windows Core – ProWMC editions it is 30 – 45 Days'
 date: 2025-05-05
 editLink: true
-sidebarTitle: 'Online KMS Method Details'
-sidebarGroup: methods
-sidebarOrder: 5
 ---
 
 # Online KMS Activation

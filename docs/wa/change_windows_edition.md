@@ -5,9 +5,6 @@ title: 'Change Windows Edition'
 description: 'This option can be found in the main menu of MAS, It can change Windows versions 7 through 11 and the equivalent server editions'
 date: 2024-06-05
 editLink: true
-sidebarTitle: 'Change Windows Edition'
-sidebarGroup: methods
-sidebarOrder: 6
 ---
 
 # Change Windows Edition

@@ -9,9 +9,6 @@ head:
   - - meta
     - name: description
       content: ohook, activation office, office 365, office 2013, office 2019, office 2021, activate all kinds of Office versions
-sidebarTitle: 'Ohook Method Details'
-sidebarGroup: methods
-sidebarOrder: 2
 ---
 
 # Ohook Activation

@@ -5,7 +5,6 @@ title: 'Unsupported Products Activation'
 description: 'only those product activation methods are mentioned that are -not supported- by MAS script'
 date: 2024-04-19
 editLink: true
-sidebarHide: true
 ---
 
 # Unsupported Products Activation

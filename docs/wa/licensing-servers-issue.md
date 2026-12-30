@@ -5,9 +5,6 @@ title: 'Licensing Servers Issue'
 description: 'In some cases, HWID activation may fail because the system couldnt connect to HWID licensing servers'
 date: 2023-02-11
 editLink: true
-sidebarTitle: 'Licensing Servers Issue'
-sidebarGroup: technical
-sidebarOrder: 5
 ---
 
 # Licensing Servers Issue
