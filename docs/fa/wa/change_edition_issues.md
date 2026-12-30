@@ -40,4 +40,4 @@ Exception calling "_DismSet Edition" with "6" argument(s): "Element not found. (
 
 :::
 
-[1]: https://gravesoft.dev/in-place_repair_upgrade
+[1]: https://massgrave.dev/in-place_repair_upgrade

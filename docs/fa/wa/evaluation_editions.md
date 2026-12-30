@@ -119,5 +119,5 @@ slmgr /rearm
 [2]: https://massgrave.dev/windows_ltsc_links
 [3]: https://msdl.gravesoft.dev/
 [4]: https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-conversion-options
-[5]: https://gravesoft.dev/fix-wpa-registry
+[5]: https://massgrave.dev/fix-wpa-registry
 [6]: https://github.com/NiREvil/windows-activation/discussions
