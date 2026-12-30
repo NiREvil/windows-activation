@@ -3,7 +3,7 @@ layout: doc
 outline: deep
 title: 'Windows 7 Download'
 description: 'All download links lead to genuine files only'
-date: 20234-01-19
+date: 2023-01-19
 editLink: true
 sidebarHide: true
 ---
