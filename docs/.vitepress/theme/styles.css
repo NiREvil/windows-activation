@@ -250,6 +250,23 @@ html {
   font-weight: 650;
 }
 
+/* titled boxes: the title sits on the top border as a rounded label */
+.vp-doc div.custom-block:has(> .custom-block-title) {
+  margin-top: 32px;
+}
+.vp-doc div.custom-block > .custom-block-title {
+  width: fit-content;
+  max-width: 100%;
+  margin: -32px 0 12px;
+  padding: 4px 14px;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--tint);
+  background: color-mix(in srgb, var(--tint) 9%, var(--vp-c-bg));
+  border: 1px solid color-mix(in srgb, var(--tint) 35%, transparent);
+  border-radius: 999px;
+}
+
 /* nested blocks (a details inside a tip) stay flat */
 .vp-doc .custom-block .custom-block {
   margin-top: 12px;
