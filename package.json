@@ -30,7 +30,7 @@
     "vue": "^3.5.48"
   },
   "dependencies": {
-    "video.js": "^8.23.3",
+    "video.js": "^10.10.0",
     "viewerjs": "^1.15.2"
   },
   "engines": {
