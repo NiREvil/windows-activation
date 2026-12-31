@@ -29,8 +29,6 @@ sidebarOrder: 1
 
 > This guide explains the activation methods supported by Microsoft Activation Scripts (MAS), with practical instructions, troubleshooting, and comparisons.
 
-**Latest MAS release:** v3.14 (11-Nov-2026). Check the [official release sources](https://github.com/massgravel/Microsoft-Activation-Scripts) for the current version.
-
 <br/>
 
 ::: tip Freedom to Dream
@@ -169,7 +167,7 @@ Settings > System > Activation [^2]
 
 ::: details Click here to see the details
 
-- **For Windows:** I personally use the **KMS method** [[see guides](./kms)] or [[Online KMS](./online_kms) for my Windows 10/11 activations. It's official, leaves no files on the system, and takes less than 3 minutes. If for some reason that fails, HWID is my go-to, as it's also official and file-less.
+- **For Windows:** I personally use the **KMS method** [see guides](./kms) or [Online KMS](./online_kms) for my Windows 10/11 activations. It's official, leaves no files on the system, and takes less than 3 minutes. If for some reason that fails, HWID is my go-to, as it's also official and file-less.
 - **For Office:** I use Ohook, or TSforge, The small differences are noted in the [summary table 👆🏿](#summary)
 
 :::
@@ -268,5 +266,5 @@ _A generic key is automatically applied by the script where needed._
 [1]: https://www.minitool.com/news/open-windows-11-powershell.html
 [2]: https://www.minitool.com/news/open-command-prompt-windows-11.html
 [3]: https://github.com/NiREvil/windows-activation/discussions
-[4]: mailto:diana.clk01@gmail.com
+[4]: mailto:dianashariati.cl@gmail.com
 [rainbow]: https://github.com/NiREvil/vless/assets/126243832/1aca7f5d-6495-44b7-aced-072bae52f256
