@@ -244,7 +244,7 @@ At the moment, we don't need any help with coding.
 [4]: https://support.microsoft.com/en-us/office/introduction-to-python-in-excel-55643c2e-ff56-4168-b1ce-9428c8308545
 [5]: https://github.com/NiREvil/windows-activation/discussions
 [6]: mailto:dianashariati.cl@gmail.com
-[7]: https://massgrave.dev/contribute
+[7]: https://massgrave.dev/contactus
 [8]: https://github.com/massgravel/Microsoft-Activation-Scripts/blob/master/MAS/All-In-One-Version-KL/MAS_AIO.cmd
 [Gemini]: https://aistudio.google.com/prompt
 [Jules]: https://jules.google/

@@ -239,6 +239,6 @@ MAS روش‌های صدور مجوز رسمی مایکروسافت را دور 
 [4]: https://support.microsoft.com/en-us/office/introduction-to-python-in-excel-55643c2e-ff56-4168-b1ce-9428c8308545
 [5]: https://github.com/NiREvil/windows-activation/discussions
 [6]: mailto:dianashariati.cl@gmail.com
-[7]: https://massgrave.dev/contribute
+[7]: https://massgrave.dev/contactus
 [8]: https://github.com/massgravel/Microsoft-Activation-Scripts/blob/master/MAS/All-In-One-Version-KL/MAS_AIO.cmd
 [rainbow]: https://github.com/NiREvil/vless/assets/126243832/1aca7f5d-6495-44b7-aced-072bae52f256
