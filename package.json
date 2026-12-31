@@ -22,7 +22,7 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
-    "markdown-it-attrs": "^4.1.6",
+    "markdown-it-attrs": "^5.0.1",
     "markdown-it-footnote": "^4.2.0",
     "vitepress": "^1.6.4",
     "vitepress-plugin-image-viewer": "^1.1.6",
