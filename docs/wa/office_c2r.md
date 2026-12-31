@@ -5,6 +5,9 @@ title: 'Office C2R Custom Install'
 description: 'office custom installation method'
 date: 2025-05-08
 editLink: true
+sidebarTitle: 'Office c2r Custom Install'
+sidebarGroup: technical
+sidebarOrder: 13
 ---
 
 # Office C2R Custom Install
@@ -15,6 +18,8 @@ editLink: true
 - Please note that in the official C2R office custom installation method, there is no ISO or any one-click solution available. Below is the simplest guide to installing customized office.    
 
 :::
+
+If downloading Office is blocked in your region, see the [regional download guidance](./bypass_microsoft_geoblocking).
 
 <br/>  
 
@@ -72,12 +77,12 @@ editLink: true
 -  [YAOCTRU][7] (Office Downloader) & [YAOCTRI][8] (Office Installer)
 -  [Office Tool Plus][9].  
 
-[1]: https://gravesoft.dev/office_c2r_links
-[2]: https://github.com/abbodi1406/WHD/raw/master/scripts/OfficeScrubber_13.zip
+[1]: ./office_c2r_links
+[2]: https://gitlab.com/-/project/11037551/uploads/f49f0d69e0aaf92e740a1f694d0438b9/OfficeScrubber_14.zip
 [3]: https://officecdn.microsoft.com/pr/wsus/setup.exe
 [4]: https://config.office.com/deploymentsettings
 [5]: https://learn.microsoft.com/en-us/projectonline/supported-languages-for-project-online  
 [6]: https://support.microsoft.com/en-us/office/display-languages-supported-in-the-visio-desktop-app-a921983e-fd5d-45ef-8af1-cedf70c53d75
-[7]: https://github.com/abbodi1406/WHD/raw/master/scripts/YAOCTRU_v10.0.zip  
-[8]: https://github.com/abbodi1406/WHD/raw/master/scripts/YAOCTRI_v11.1.zip  
-[9]: http://otp.landian.vip/  
+[7]: https://pixeldrain.com/u/VUo4mjaM
+[8]: https://pixeldrain.com/u/nrCgsLJa
+[9]: https://otp.landian.vip/

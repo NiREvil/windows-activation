@@ -5,6 +5,9 @@ title: 'فعال‌سازی دستی HWID'
 description: 'آموزش فعال‌سازی HWID ویندوز 10/11 بدون نیاز به اسکریپت، ویژه کسانی که ترجیح می‌دهند مراحل را خودشان انجام دهند.'
 date: 2024-02-11
 editLink: true
+sidebarTitle: 'نصب دستی HWID'
+sidebarGroup: manual
+sidebarOrder: 1
 ---
 
 # فعال‌سازی دستی HWID ویندوز 10/11

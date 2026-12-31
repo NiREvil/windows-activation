@@ -1,0 +1,9 @@
+/* Self-hosted Vazirmatn (served from /public/font) — no Google Fonts round-trip */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/font/Vazirmatn-VariableFont.woff2') format('woff2-variations'),
+    url('/font/Vazirmatn-VariableFont.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

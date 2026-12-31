@@ -9,6 +9,9 @@ head:
   - - meta
     - name: keywords
       content: windows activation, office 2013, windows 10, windows 11, hwid or kms, kms, hwid, tsforge
+sidebarTitle: 'TSforge Method Details'
+sidebarGroup: methods
+sidebarOrder: 3
 ---
 
 # TSforge Activation  
@@ -24,7 +27,7 @@ head:
 -   This activation is permanent until a Windows reinstall or a major feature upgrade (not to be confused with small enablement upgrades or monthly cumulative updates).  
 -   This activation method **Doesn't modify any Windows components and doesn't install any new files.**   
 -   Once the system is activated, hardware can be changed arbitrarily without triggering de-activation.  
--   Internet is not required for ZeroCID or KMS4k, but it is required for StaticCID. The script uses the StaticCID method from Windows 10 20H1 (19041) and later versions.   
+-   Internet is not required for ZeroCID or KMS4k, but it is required for StaticCID. MAS uses StaticCID on Windows 11 24H2 (build 26100) and later.
 -   This activation method can activate any of the following products if a phone license is available and licensing is managed by the system's SPP. For example,   
     *   Windows Vista and later
     *   Windows Server 2008 and later
@@ -68,7 +71,7 @@ head:
   - Windows 8.1/10/11 - `C:\Windows\System32\spp\store\2.0\tokens.dat`
 - In normal product key installation and phone activation, associated cache data is written to the physical store and token store. Said phone activation data is [cryptographically checked][1] against the Installation ID before being written. When SPP relaunches, it is only given a very basic check against the current Hardware ID.
 - By writing forged cache data directly to the physical store and token store, we can bypass both checks, causing SPP to believe it installed a fake product key and/or confirmation ID.
-- To bypass checks for hardware changes, a [Hardware ID](./Hwid#hardware-id) with a threshold of 0 is included in this forged data.
+- To bypass checks for hardware changes, a [Hardware ID](./hwid#hardware-id) with a threshold of 0 is included in this forged data.
 - On Windows 7, the fake product key data does not contain a value known as the "Key Unique ID". This value is required for both WAT and online activation, so removing it causes both to be non-functional, preventing WAT from triggering de-activation.
 - The presence of valid product key and confirmation ID data causes SPP to activate the specified product as long as it is capable of phone activation.
 - This process is implemented as the ZeroCID option in [TSforge][2]
@@ -138,6 +141,12 @@ This activation method can activate any of the following products if a phone lic
   - Windows Vista and later
   - Windows Server 2008 and later
   - Office 2010 and later
+
+::: info Windows 10 Consumer ESU
+
+The two-year Consumer ESU program uses CLIP licensing rather than SPP and is not supported by TSforge. Commercial Windows 10 ESU remains supported.
+
+:::
 
 ::: tip Note
 
@@ -250,7 +259,7 @@ a797d61e-1475-470b-86c8-f737a72c188d   StarterN
   - WLMS service protects the SPPSVC service and prevents it from stopping. Although permanent activation license is available, its officially not supported.
 - **Server Azure Datacenter (ServerTurbine) edition**
   - It does not support activation on non-azure systems.
-- **Windows 10 Consumer ESU (1 Year)**
+- **Windows 10 Consumer ESU (2 Years)**
   - Its licensing is based on CLIP, not SPP.
   - You can activate commercial ESU for 3 years on Pro and higher level editions with TSforge.
  

@@ -5,6 +5,9 @@ title: 'Fix Windows Services'
 description: 'if the script shows that -sppsvc service- is corrupt, Follow the steps'
 date: 2024-02-05
 editLink: true
+sidebarTitle: 'Fix Windows Services'
+sidebarGroup: technical
+sidebarOrder: 10
 ---
 
 # Fix Windows Services

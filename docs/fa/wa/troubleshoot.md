@@ -9,6 +9,9 @@ head:
   - - meta
     - name: description
       content: رفع مشکل، سوالات، ابهام، گفتگوی آزاد، ایراد
+sidebarTitle: 'گزارش مشکلات'
+sidebarGroup: support
+sidebarOrder: 1
 ---
 
 ## رفع مشکلات
@@ -21,6 +24,7 @@ head:
 > - ساخت اکانت نیاز نیست
 > - متن خطا به همراه اسکرین‌شات ارسال شود.
 
+برای ارتباط با پروژه اصلی نیز می‌توانید از [GitHub](https://github.com/massgravel/Microsoft-Activation-Scripts)، [Reddit](https://www.reddit.com/r/MAS_Activator/) یا [Bluesky](https://bsky.app/profile/massgrave.dev) استفاده کنید.
 
 [1]: https://github.com/NiREvil/windows-activation/discussions
 [2]: mailto:dianashariati.cl@gmail.com
